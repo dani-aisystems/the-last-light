@@ -16,7 +16,7 @@ h = h.replace("</style>", ".qr svg{width:100%;height:100%;display:block}</style>
 h = h.replace('Трейлър, <span class="ph">1:17</span>. Глас на разказвача: elevenlabs.io.',
               'Трейлър, 1:17. Глас на разказвача: elevenlabs.io.<br>dani-aisystems.github.io/the-last-light')
 h = re.sub(r'<p class="small" style="margin-bottom:1.6mm"><b>Автор:</b>.*?</p>',
-           '<p class="small" style="margin-bottom:1.6mm"><b>Автор:</b> Даниел Янчев<br>daniel.aisystems@gmail.com<br>Instagram: @_d.yanchev_</p>', h, flags=re.S)
+           '<p class="small" style="margin-bottom:1.6mm"><b>Автор:</b> Даниел Янчев<br>ПГЕЕ, Пловдив · 11. клас<br>daniel.aisystems@gmail.com<br>Instagram: @_d.yanchev_</p>', h, flags=re.S)
 h = re.sub(r"<!--.*?-->", "", h, flags=re.S)
 assert "[[" not in h and "class=\"ph\"" not in h, "placeholders left"
 (OUT/"leaflet.html").write_text(h, encoding="utf-8")
