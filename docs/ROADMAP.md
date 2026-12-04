@@ -63,6 +63,17 @@ A stage is complete only when Daniel says so. A build that compiles, or Claude's
 | 5 | Sound and cinematic presentation | ⬜ Brief items 30, 33, 34 added |
 | 6 | Menus, effects and final polish | ⬜ Brief items 1, 2, 4 added (they extend the existing Pause and main-menu bullets) |
 
+## Audit programme of 2026-11-15 (lettered stages)
+The plan and every stage record are in `docs/last_light/audit-2026-11/` (start with its README; the stage table is `07_roadmap.md` §12). Order: 0 → A → B → S → P → C → R → D → E → F → H → G, each with Daniel's approval.
+
+| Stage | Status | Record |
+|---|---|---|
+| 0 Baseline | ✅ done 2026-11-15 | `00_stage0_evidence.md` |
+| B Cabin and interface | ✅ committed locally 2026-11-16 | `10_stageB_evidence.md` |
+| A Critical systems | ✅ committed locally 2026-11-16 | `11_stageA_evidence.md` |
+| S Stairwell and door | 🟡 in progress (another session) | `13_stageS_evidence.md` |
+| **M Ocean Boundary Concealment & Atmospheric Fog** (added 2026-11-16, Daniel's brief) | **Research & Planning — Awaiting Approval** | `14_stageM_ocean_boundary_fog.md`. Proposed to take M2, M4 and the horizon blend from Stage E and run before E; it feeds Stage F's far-range decision. No game files changed yet |
+
 ## Daniel's brief of 2026-11-06 (items 1–37): stage integration
 **The master reference is `projects/games/last_light/FINDINGS_LOG.md`.** It has one entry per item, with the current implementation, root cause, solution, acceptance criteria, files, dependencies and status.
 

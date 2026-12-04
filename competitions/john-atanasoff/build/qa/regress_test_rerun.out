@@ -1,0 +1,574 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SEA radial: 203008 triangles, built in 87 ms
+R1 mouse restore after a reply
+  PASS free-walk wants mouse-look before dialogue
+  PASS person choices are shown
+  PASS open choices keep mouse-look in free walk
+  PASS key 1 picks the first reply (got [0])
+  PASS choices close after the pick
+  PASS mouse-look wanted again after the pick
+  PASS radio choices unlocked inside the radio view
+  PASS key 2 picks the second reply (got [1])
+  PASS picking a reply sends no radio order (orders=0)
+  PASS with no replies open, key 3 sends a radio order (orders=1)
+  PASS no radio orders under pause (orders=1)
+  PASS device view keeps the cursor free after a pick
+  PASS leaving the radio view with replies open gives mouse-look back (no stuck pointer)
+  PASS radio replies hide once the keeper is away from the handset
+R2 choices vs radio command panel
+  PASS 1920x1080 (canvas 1920x1080) both visible
+  PASS 1920x1080 (canvas 1920x1080) choices [P: (48.0, 560.0), S: (700.0, 236.0)] clear of command panel [P: (1566.0, 240.0), S: (330.0, 600.0)]
+  PASS 1920x1080 (canvas 1920x1080) choices clear of the speech panel
+  PASS 1920x1080 (canvas 1920x1080) choices fully on screen
+  PASS 1280x720 (canvas 1920x1080) both visible
+  PASS 1280x720 (canvas 1920x1080) choices [P: (48.0, 560.0), S: (700.0, 236.0)] clear of command panel [P: (1566.0, 240.0), S: (330.0, 600.0)]
+  PASS 1280x720 (canvas 1920x1080) choices clear of the speech panel
+  PASS 1280x720 (canvas 1920x1080) choices fully on screen
+  PASS 1920x1200 (canvas 1920x1200) both visible
+  PASS 1920x1200 (canvas 1920x1200) choices [P: (48.0, 680.0), S: (700.0, 236.0)] clear of command panel [P: (1566.0, 300.0), S: (330.0, 600.0)]
+  PASS 1920x1200 (canvas 1920x1200) choices clear of the speech panel
+  PASS 1920x1200 (canvas 1920x1200) choices fully on screen
+  PASS 1440x1080 (canvas 1920x1440) both visible
+  PASS 1440x1080 (canvas 1920x1440) choices [P: (48.0, 920.0), S: (700.0, 236.0)] clear of command panel [P: (1566.0, 420.0), S: (330.0, 600.0)]
+  PASS 1440x1080 (canvas 1920x1440) choices clear of the speech panel
+  PASS 1440x1080 (canvas 1920x1440) choices fully on screen
+  PASS 2560x1080 (canvas 2560x1080) both visible
+  PASS 2560x1080 (canvas 2560x1080) choices [P: (48.0, 560.0), S: (700.0, 236.0)] clear of command panel [P: (2206.0, 240.0), S: (330.0, 600.0)]
+  PASS 2560x1080 (canvas 2560x1080) choices clear of the speech panel
+  PASS 2560x1080 (canvas 2560x1080) choices fully on screen
+R3 input under pause
+  PASS E under pause does not advance (advances=0)
+  PASS typewriter frozen under pause (0.0 -> 0.0)
+  PASS E under pause does not complete the line
+  PASS choices cannot be picked under pause (picks=0)
+  PASS after unpause key 1 picks (picks=1)
+  PASS radio narration does not open the radio panel
+  PASS radio narration is an italic subtitle
+  PASS radio narration has no speaker name
+  PASS the conversation stays a radio conversation (reply gating)
+  PASS the next radio line opens the radio panel again
+  PASS no radio replies directly after narration (the handset hint would be hidden): []
+R5 interaction state (Stage 2A)
+  PASS radio prompt is '[E]  Use the radio' ({ "text": "Use the radio", "sub": "", "ok": true, "reason": "", "key": "[E]" })
+  PASS START with the valve shut can be tried ({ "text": "Hold to crank the generator", "sub": "", "ok": true, "reason": "", "key": "[E]" })
+  PASS START press with the valve shut cranks ([{ "type": "gen_crank" }, { "type": "click", "device": "start" }])
+  PASS with the valve shut the crank fails (why: valve) and the engine is off again
+  PASS START while running says so
+  PASS START with the valve open and the engine stopped is available
+  PASS a repeated refusal within 3 s is not shown again
+  PASS charging ON with the engine stopped adds a note
+  PASS door in ch1: '[E]  Try the stair door'
+  PASS door in ch4 before the boat is alongside: no key ({ "text": "The stair door", "sub": "", "ok": false, "reason": "", "key": "" })
+  PASS door in ch4 once she's alongside: '[E]  Dog the stair door hard' ({ "text": "Dog the stair door hard", "sub": "", "ok": true, "reason": "", "key": "[E]" })
+  PASS dogged door: no key ({ "text": "The stair door  ·  dogged hard", "sub": "", "ok": false, "reason": "", "key": "" })
+  PASS open door says so
+  PASS radio view: no clickable prompt that does nothing (reachable: ["logbook", "radio_card", "chart", "phone", "binoculars", "barometer", "forecast", "pipe", "compass"])
+  PASS radio view -> the chart is clickable and opens the chart inspection
+  PASS console view: no clickable prompt that does nothing (reachable: ["clockwork", "handwheel", "note", "mode", "intensity"])
+  PASS chart view: no clickable prompt that does nothing (reachable: ["radio", "logbook", "drawer", "radio_card", "radar", "binoculars", "pipe", "forecast", "phone"])
+  PASS pause while holding START stops cranking (was cranking=true)
+R6 radio panel (Stage 2B)
+  PASS vessel buttons keep their identity across refreshes (2 buttons)
+  PASS a click across a list refresh selects the vessel (selected 2, wanted 2)
+  PASS Space after clicking an order does not send it again (click sent 1, total 1)
+  PASS Tab tip shows with two vessels and retires after two uses (shown=true, now=false)
+  PASS knob tip: '[Wheel] turn  ·  [Right click] turn it back' -> '[Right click] turn it back' after two wheel turns
+  PASS tips counted by tests are not written to settings.cfg
+R7 gamepad and camera (Stage 2C)
+  PASS no two first-person actions share a pad input ([])
+  PASS v1 boost no longer shares A with interact
+  PASS right stick: deadzone 0.0000, full turn -1.41 rad in 20 frames, stops on release
+  PASS a pad input switches the prompts to pad glyphs
+  PASS pad prompt key is [A] ([A])
+  PASS pad A switches the radar breaker under the crosshair (hovered=brk_radar)
+  PASS camera sits at the eye right after a placement (0.000 m)
+  PASS pad: hold A on START cranks, release stops (hovered=start)
+  PASS pad: A on the stair door gives the bolted-door line (hovered=door)
+  PASS entering a device view on the pad starts the pad cursor
+  PASS pad cursor + A turns MODE (0 -> 1), LB turns it back (0)
+  PASS right stick moves the device-view cursor (1086 -> 1496 px)
+  PASS pad B steps back out of the device view
+  PASS pad cursor + A presses the radio order under it (sent 1)
+  PASS RB selects the next vessel in the radio view
+  PASS pad: the first reply has focus and A picks it (focused=true, picked=0)
+  PASS Head bob off: no bob or roll while walking
+  PASS a key press switches back to keyboard glyphs
+R8 cabin pass: cursor, chart, torch
+  PASS only player.capture_mouse sets the mouse mode in-game (other writers: [])
+  PASS replies open in free walk: mouse look stays on
+  PASS the wheel, E, Down and Space do not answer (picked -1)
+  PASS key 2 answers the second reply (picked 1)
+  PASS radio replies: hidden beside the radio, shown in the radio view, hidden after leaving it (true/true/true)
+  PASS back in the radio view the replies return
+  PASS chart inspection opens and frees the pointer
+  PASS a left click and the wheel zoom instead of closing the chart (zoom 1.15)
+  PASS right click closes the chart and gives free-walk mouse look back (open=false enabled=true focused= paused=false capture=true)
+  PASS the chart inspection uses the desk chart's own texture
+  PASS E closes the document without advancing the line under it (advances 0)
+  PASS torch with the lights on: no key, 'for when the power fails' ({ "text": "The torch, for when the power fails", "sub": "", "ok": false, "reason": "", "key": "" })
+  PASS torch in a blackout: '[E]  Pick up the torch' ({ "text": "Pick up the torch", "sub": "", "ok": true, "reason": "", "key": "[E]" })
+  PASS the crosshair finds the torch on the shelf (hovered=torch)
+  PASS E takes the torch: the beam is on and the shelf torch is gone (2 meshes)
+  PASS F switches the torch off and on again
+  PASS the beam casts shadows and reaches across the room
+  PASS the save remembers the keeper has the torch
+  PASS 4 rounds of radio, chart, pause and console all return to mouse look (failures: [])
+R9 dialogue foundation
+  PASS serif and its italic are bundled font files ((res://assets/fonts/libre_baskerville/LibreBaskerville[wght].ttf):<FontFile#-9223371934949962726> / (res://assets/fonts/libre_baskerville/LibreBaskerville-Italic[wght].ttf):<FontFile#-9223371931762291535>)
+  PASS subtitle italics use the italic face
+  PASS bundled font loads: SourceSans3[wght].ttf
+  PASS bundled font loads: CourierPrime-Regular.ttf
+  PASS bundled font loads: Cedarville-Cursive.ttf
+  PASS only the lower-case 'Ross said:' line is rejected (["r9:10 cannot parse: Ross said: not a speaker line"])
+  PASS MORAG(worried): parses with its expression
+  PASS looks: in-room / radio / thought / sound / @radio (["person", "radio", "thought", "sound", "radio"])
+  PASS Ross is the man at the door before his name (["The man at the door", "Morag Fraser", "", "", "The man at the door"])
+  PASS history keeps the name as shown (no ROSS before the reveal)
+  PASS history entries carry chapter and conversation
+  PASS after knows_name the same line is Alasdair Ross
+  PASS a named speaker inside a thought scene is a person subtitle, not Callum's thought
+  PASS pre-3A saves: raw ROSS entries are rewritten as shown
+  PASS radio name row carries the identity line (Morag Fraser | STORNOWAY COASTGUARD  ·  HM Coastguard · radio officer M. Fraser)
+  PASS identity line is at least 15 px (was a 9-10 px drawing)
+  PASS an unresolved ROSS item still shows only the man at the door (The man at the door)
+  PASS person-scene narration is an italic thought
+  PASS sound caption in capitals, no name
+  PASS a caption already in brackets in the script is not double-bracketed ([center][color=#c8b88c][font_size=20][lb] A CARRIER ON CHANNEL 16. TWO CLICKS. ][/font_size][/color][/center])
+  PASS the subtitle block keeps its height while typing (108 -> 108 px)
+  PASS nothing types while the screen is black (0.0 chars)
+  PASS typing resumes when the fade lifts (22.8 chars)
+  PASS the typewriter waits while a document is open
+  PASS duty line tokens resolve (Get your bearings. Walk with W A S D; look around with the mouse.)
+  PASS x0.8 duty line, chapter card and notices follow the text size
+  PASS x1.0 duty line, chapter card and notices follow the text size
+  PASS x1.5 duty line, chapter card and notices follow the text size
+  PASS H / View opens the history, pauses and frees the pointer
+  PASS the history shows names as they were shown
+  PASS E and 1 under the history neither advance nor answer
+  PASS H closes it: play resumes, mouse policy as before
+  PASS the highlighted reply is still highlighted for the pad
+  PASS pause menu > Dialogue history opens over the pause menu
+  PASS closing it returns to the pause menu, still paused
+  PASS backlog_ui never touches Input.mouse_mode
+R10 narrative mechanics (Stage 3B)
+  PASS a story jam binds at once with the repeater on 046 (46.0°)
+  PASS 10 s jammed in AUTO: MAIN does not trip, the jam holds
+  PASS losing MAIN does not clear a story jam (the ch2 race)
+  PASS MANUAL on the tooth: the handwheel is rigid
+  PASS OFF: the wheel will not drive her forward past the tooth
+  PASS backing the handwheel past the tooth frees it (-32.5°)
+  PASS Ross assist: the beam is held on the Iona Star in MANUAL
+  PASS the assist is only a MANUAL thing
+  PASS a timeskip holds the story
+  PASS under black: no typing, and E does not finish the line
+  PASS the hold is released when the fade has lifted (98 frames)
+  PASS the ending card covers the screen and holds dialogue
+  PASS the title is set in spaced capitals (C O R R E C T I O N)
+  PASS every epilogue line was shown, then the card released by itself (88 frames)
+  PASS ch2 after Gannet: Rory and Morag can be called (["opt_ch2_rory", "opt_ch2_morag"])
+  PASS the calls close once the archive beat has run
+  PASS a call starts from the panel
+  PASS the beat's talk waits for the optional call (["opt_ch2_morag"])
+  PASS then the Mary Ellen calls
+  PASS a call is offered once
+  PASS the radio panel lists both calls
+  PASS no calls, no 'Call a station' box
+  PASS his name shows only after he says it (door: ["", "The man at the door", "The man at the door", "The man at the door", "The man at the door", "The man at the door", "The man at the door", "", "The man at the door", "The man at the door", "", "", "", "The man at the door"], ch5: The man at the door -> Alasdair Ross)
+  PASS the history never stored the name before it was known
+  PASS drawing the bolt sets `bolted` and says so
+  PASS door kept shut: the photograph lies inside the door
+  PASS door opened: from ch5 he has left it on the desk
+R11 brief G1: input split, guards, card order, radar, comms
+  PASS E does not finish or advance a dialogue line (item 7)
+  PASS the dialogue layer never reads the interact action, so E always reaches the player
+  PASS Space does not finish or advance a line (D1)
+  PASS a number key in the replies' first 0.4 s is ignored (item 25)
+  PASS after the guard, key 1 answers
+  PASS the clock / chapter card draws above the fade (item 21)
+  PASS the time skip clock is fully up on black for 1909 ms (>= 1500)
+  PASS the radar is an info target, not a radio focus (item 23)
+  PASS standing near the radio without the radio view does not answer it
+  PASS a sim radio line waits behind a story line (item 26)
+  PASS the sim radio line is in the transcript
+  PASS it shows once the story line has closed
+R12 brief G2: pause, feedback, objective panel
+  PASS pause menu: Resume / Transcript / Options / Main menu, no saving (["Resume", "Transcript   ·   H", "Options", "Main menu"])
+  PASS Options is handed to main_fp and the pause menu steps aside
+  PASS Main menu asks first
+  PASS resuming closes the question
+  PASS E on the generator: Callum says the valve is shut (Stopped. The fuel valve's shut: open it, then hold START.)
+  PASS the check's thought is in the transcript
+  PASS a flat battery is called flat
+R13 G2b duty HUD
+  PASS Standard: a new duty fades in with its caption and line (THE WATCH)
+  PASS Standard: no checkboxes or step list
+  PASS Standard: a finished duty shows its tick (no step list)
+  PASS the duty line sits top-left inside the safe margin ([P: (76.8, 91.8), S: (577.0, 81.0)])
+  PASS the plate is dark enough to carry the text on a lit wall (a=0.68)
+  PASS Standard: the line fades out after its hold time
+  PASS J / R3 brings the duty back
+  PASS Standard in a device view: no duty line, the hint still shows
+  PASS x1.0 recalled in the radio view, clear of the radio panel ([P: (76.8, 91.8), S: (618.0, 138.0)] / [P: (1566.0, 218.5), S: (330.0, 643.0)])
+  PASS x1.5 recalled in the radio view, clear of the radio panel ([P: (76.8, 91.8), S: (618.0, 233.0)] / [P: (1478.0, 143.0), S: (418.0, 794.0)])
+  PASS Full: checkbox, and the steps as dotted one-liners (2 rows)
+  PASS Full: the done step is dimmed, the open one is not
+  PASS Full: the duty stays on screen
+  PASS x0.8 Full: on screen and clear of a long notice ([P: (76.8, 91.8), S: (498.0, 114.0)] / [P: (696.5, 36.0), S: (527.0, 44.0)])
+  PASS x1.0 Full: on screen and clear of a long notice ([P: (76.8, 91.8), S: (603.0, 133.0)] / [P: (627.5, 36.0), S: (665.0, 44.0)])
+  PASS x1.5 Full: on screen and clear of a long notice ([P: (76.8, 91.8), S: (618.0, 226.0)] / [P: (461.0, 36.0), S: (998.0, 45.0)])
+  PASS Minimal: a new duty does not announce itself
+  PASS Minimal: J / R3 still shows it
+R14 G2b logbook and log slips
+  PASS an empty night: the log page shows no rows ([])
+  PASS after 16.22 only the 16.22 row is on the page (["log_1622"])
+  PASS D turns to the pencil Duties page
+  PASS the Duties page lists the duties known tonight (["duty:power", "sub:power.torch~", "sub:power.fuel~", "sub:power.engine"])
+  PASS closing from the Duties page counts as reading the log (["log_1971"])
+  PASS a written row appears as a slip top-right ([P: (1190.4, 91.8), S: (652.7999, 94.11903)])
+  PASS the ink is revealed left to right (89 -> 464 px)
+  PASS the slip is gone after a few seconds
+R15 G3a equipment
+  PASS the held compass and binoculars are built from the desk props (4 / 3 meshes)
+  PASS G and B belong to the compass and binoculars only
+  PASS no compass before it is taken from the window sill (The hand compass is on the east window sill.)
+  PASS looking at the compass on the sill targets the compass (compass; ray: ["compass@1.05(L2)"]; compass layer 2)
+  PASS taking them hides the desk props and marks them taken
+  PASS the compass is in hand and its needle points north within 1 deg at every yaw (worst 0.00)
+  PASS the desk compass's needle points north too (0.00 deg)
+  PASS binoculars up: FOV 10.1, mask on, torch out, look x0.139
+  PASS E lowers the binoculars first; the view, mask and torch are back (FOV 72.0)
+  PASS a device view puts the compass away
+  PASS a save restores the kit in hand and the empty desk
+R16 G3b hands
+  PASS hands.glb gives two 19-bone hands (16 + wrist, forearm, elbow) and all eight grip poses (38 bones, poses ["L_binoculars", "L_compass", "L_relaxed", "L_torch", "R_binoculars", "R_compass", "R_relaxed", "R_torch"])
+  PASS nothing in hand, no hands ({ "L": false, "R": false })
+  PASS the compass sits in the left hand, compass grip reached (0.0 deg off); the right hand is empty and hidden
+  PASS torch on: it's in the right fist (0.0 deg off the grip), the beam leaves from its lens ((0.161031, -0.20847, -0.44))
+  PASS the torch fist is closed: middle finger PIP 72 deg from rest
+  PASS nose to a wall the torch light stays this side of it (0.026 m short of the wall face)
+  PASS no hand bone inside the near plane at either pitch limit (nearest 0.252 m, near 0.03)
+  PASS compass and torch hands: no skin or sleeve within 5 cm of the eye in front of the face (nearest 1.000 m, 6206 vertices)
+  PASS raising the binoculars: a hand on each barrel (0.0 / 0.0 deg off), the torch away, the eye clear (1.000 m)
+  PASS halfway up, the binoculars and both hands are in view and the view has not zoomed yet (FOV 72.0)
+  PASS at the eyes only the view is left: no hands ({ "L": false, "R": false })
+  PASS lowered: back to the torch hand ({ "L": false, "R": true })
+  PASS a device view puts the hands away ({ "L": false, "R": false })
+R17 G3c body
+  PASS body.glb: 19 bones; legs, boots and torso seen; arms and head shadow-only
+  PASS standing still: idle, the ankles on the floor (0.094 m above it; the clear line ahead 4.8 m)
+  PASS walking: the walk plays, its rate matched to the speed (1.60 m/s, x1.00)
+  PASS a planted foot slides 0.014 m a step at the walking speed (under 0.03)
+  PASS turning on the spot steps round (turn, 3.0 rad/s)
+  PASS standing again once the turn stops (idle)
+  PASS the seen body stays clear of the eye, level and looking down (nearest 1.000 m in front)
+  PASS the radio view: seated, the head under the view's eye (0.030 m off), the hips at the seat (0.55 m)
+  PASS another device view puts the body away
+  PASS back on his feet after leaving the view (idle)
+R18 G4a cabin
+  PASS the orders can be looked at (interaction volume)
+  PASS the pipe can be looked at (interaction volume)
+  PASS the note can be looked at (interaction volume)
+  PASS the orders' line 5 reads as a thought (The orders. Five: fuel valve open before START.)
+  PASS Iain's pipe has its line (Father's pipe. I've never lit it.)
+  PASS the console note carries the written note_046 texture
+R19 G6a ending sequence and credits
+  PASS no ending panels before the ending card
+  PASS a truth + saved + confessed campaign gets ["p1_wheel", "p2_gut", "p3_correction_ross", "p4_correction"] (["p1_wheel", "p2_gut", "p3_correction_ross", "p4_correction"])
+  PASS the first panel follows the fade to warm black
+  PASS p1 with its art shows the image, not the stand-in plate
+  PASS E, 1-4, F, G, B, J, L, H never move the ending on
+  PASS ... and open nothing (held '')
+  PASS sim radio chatter is logged but never shown over the ending (0 -> 0 subtitles)
+  PASS Space and a click after the dwell do not move the ending on (D1)
+  PASS the panel moves on to the Iona Star by itself (p2_gut)
+  PASS P3 is the rendered log page through the panel grade
+  PASS the sequence and the closing card finish and release the story by themselves (190 frames)
+  PASS every panel was shown, in order (["p1_wheel", "p2_gut", "p3_correction_ross", "p4_correction"])
+  PASS the ending's lines read beside P4 (2)
+  PASS the closing card shows the title and the 2 closing lines (2)
+  PASS the credits music plays on the Music bus
+  PASS the credits text is the corrected one
+  PASS the credits name the music, the recorded sounds, the licence file and the full cast (R3)
+  PASS the credits roll up by themselves (16 -> 41 px)
+  PASS Esc jumps to the end: 'Return to the title'
+  PASS its button finishes the credits (main_fp returns to the title)
+R20 item 22 radio portraits
+  PASS Morag (worried) gets her worried print
+  PASS an expression with no print falls back to neutral
+  PASS the Mary Ellen's card is the boat print
+  PASS no print for the Corrie May or the unrevealed visitor
+  PASS Ross has only the silhouette print
+  PASS a Mary Ellen radio line shows the boat print on the card
+  PASS the photo fills the card inside a 2 px keyline (card (152.0, 190.0), photo [P: (2.0, 2.0), S: (148.0, 186.0)])
+  PASS the photo is cover-cropped, not stretched (source [P: (1.376343, 0.0), S: (509.2473, 640.0)])
+  PASS x0.8 text: the card stays (152.0, 190.0) (got (152.0, 190.0))
+  PASS x1.5 text: the card stays (152.0, 190.0) (got (152.0, 190.0))
+  PASS a tagged line shows that expression's print
+  PASS a caller with no print keeps the line drawing
+R21 G6c title menu
+SEA radial: 203008 triangles, built in 529 ms
+  PASS no save: no Continue (["New Game", "Load Game", "Options", "Credits", "Quit"])
+  PASS no save: New Game is the top item
+  PASS the shipped links.json: Instagram and Contact beside the signature (G6d E, DECISIONS Q14)
+  PASS the subtitle is two lines (G6d E)
+  PASS the subtitle is centred under the logotype (437 vs 437)
+  PASS the subtitle fits the logotype's width in full ink (624 px)
+SEA radial: 203008 triangles, built in 492 ms
+WARNING: MenuLinks: skipped link 'Plain http' (http://example.com)
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] load_links (res://scripts/ui/menu_links.gd:45)
+         [1] setup (res://scripts/ui/menu_links.gd:66)
+         [2] show_menu (res://scripts/main_fp.gd:207)
+         [3] _r21_build (res://tests/regress_test.gd:2254)
+         [4] _r21_menu_g6c (res://tests/regress_test.gd:2293)
+         [5] _r21_build (res://tests/regress_test.gd:2258)
+         [6] _frames (res://tests/regress_test.gd:76)
+WARNING: MenuLinks: skipped link 'Script' (javascript:alert(1))
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] load_links (res://scripts/ui/menu_links.gd:45)
+         [1] setup (res://scripts/ui/menu_links.gd:66)
+         [2] show_menu (res://scripts/main_fp.gd:207)
+         [3] _r21_build (res://tests/regress_test.gd:2254)
+         [4] _r21_menu_g6c (res://tests/regress_test.gd:2293)
+         [5] _r21_build (res://tests/regress_test.gd:2258)
+         [6] _frames (res://tests/regress_test.gd:76)
+  PASS a save: Continue first (["Continue", "New Game", "Load Game", "Options", "Credits", "Quit"])
+  PASS only Continue is a top item
+  PASS the rank is brightness: the primary pair (Continue, New Game) full parchment, the rest quiet, all small
+  PASS the Continue info, no minutes played (CHAPTER I · THE WATCH · 20.20 · SAVED 6 NOV)
+  PASS save_line formats any save
+  PASS the Continue info shows on Continue only (1.00 / 0.00), its slot kept
+  PASS one glow, behind the focused item's text (1.60x its width)
+  PASS the test file: three links (3)
+WARNING: MenuLinks: skipped link 'Plain http' (http://example.com)
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] load_links (res://scripts/ui/menu_links.gd:45)
+         [1] _r21_menu_g6c (res://tests/regress_test.gd:2328)
+WARNING: MenuLinks: skipped link 'Script' (javascript:alert(1))
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] load_links (res://scripts/ui/menu_links.gd:45)
+         [1] _r21_menu_g6c (res://tests/regress_test.gd:2328)
+  PASS http: and javascript: links are rejected
+  PASS the links rest at 45 % alpha
+  PASS the title has the keeper's boat alongside the landing ((7.741543, 0.335736, -20.41737))
+  PASS its painter runs from the bow ring
+  PASS 1920x1080: the lantern at 0.69 of the width ([0.689, 0.689, 0.689])
+  PASS 1920x1080: the lantern is clear of the column (ends at 0.39)
+  PASS 1920x1200: the lantern at 0.69 of the width ([0.689, 0.689, 0.689])
+  PASS 1920x1200: the lantern is clear of the column (ends at 0.39)
+  PASS 2560x1080: the lantern at 0.69 of the width ([0.689, 0.689, 0.689])
+  PASS 2560x1080: the lantern is clear of the column (ends at 0.31)
+  PASS 16:9: the island fills 0.48-0.92 of the width, the lantern at 0.28 of the height
+  PASS hovering Options gives it the focus
+  PASS one highlight after the hover (lit ["Options"], ticks ["Options"])
+  PASS keyboard down with the pointer still on Options: only Credits is lit (lit ["Credits"], ticks ["Credits"])
+  PASS hover again: only Load Game (lit ["Load Game"])
+  PASS the focused item's glow swells with the beam (1.00)
+  PASS an open panel locks the column and the links
+  PASS Esc closes Options and the focus is back on Options
+  PASS the credits lock the column
+  PASS after the credits the focus is back on Credits
+  PASS hovering a link lifts it to full alpha and takes the focus (1.00)
+  PASS pressing a link opens its URL (["https://example.com/instagram"])
+  PASS 1920x1080 text 0.8: column [P: (95.0, 173.0), S: (662.0, 622.0)] and corner [P: (1300.0, 1006.0), S: (562.0, 30.0)] apart, on screen
+  PASS 1920x1080 text 1.0: column [P: (95.0, 173.0), S: (662.0, 680.0)] and corner [P: (1215.0, 1002.0), S: (647.0, 34.0)] apart, on screen
+  PASS 1920x1080 text 1.5: column [P: (95.0, 173.0), S: (700.0, 818.0)] and corner [P: (990.0, 990.0), S: (872.0, 46.0)] apart, on screen
+  PASS 1920x1200 text 0.8: column [P: (95.0, 192.0), S: (662.0, 622.0)] and corner [P: (1300.0, 1126.0), S: (562.0, 30.0)] apart, on screen
+  PASS 1920x1200 text 1.0: column [P: (95.0, 192.0), S: (662.0, 680.0)] and corner [P: (1215.0, 1122.0), S: (647.0, 34.0)] apart, on screen
+  PASS 1920x1200 text 1.5: column [P: (95.0, 192.0), S: (700.0, 818.0)] and corner [P: (990.0, 1110.0), S: (872.0, 46.0)] apart, on screen
+  PASS down (keys, then d-pad) walks the menu and then the links (["Continue", "New Game", "Load Game", "Options", "Credits", "Quit", "INSTAGRAM", "TRAILER", "CONTACT"])
+  PASS up from the links comes back to Quit
+SEA radial: 203008 triangles, built in 3064 ms
+  PASS Reduce motion: the whole menu is up after 1.1 s (1.00)
+  PASS Reduce motion: the glow shows at once and holds still (no beam)
+  PASS Reduce motion: the Continue info shows at once
+R22 saves isolated from the player's
+  PASS a test run saves to user://saves_test (user://saves_test)
+  PASS the player's saves are untouched by the run (4 files)
+  PASS the island model brings the landing and walkway
+  PASS the shore foam follows the island's coast (19.9-23.4 m)
+  PASS in the story the landing is empty (no title boat)
+  PASS the base door faces the landing (bearing 35.0, want 35)
+  PASS the visitor's base-door sound is at the door (35.0 vs 35.0)
+  PASS the tower's own skin covers the watch room (y 19.95-23.32)
+  PASS the window sky-spill lights make no specular (3 lights)
+R23 G6d title storm
+  PASS title lightning: 446 strikes, gaps 4.05-14.00 s (floor 4.0, about 4-14)
+  PASS never regular: mean 8.1 s, spread 3.1 s, 0 gaps repeating the last
+  PASS the mix: mostly flickers, some sheets, occasional bolts { "flicker": 247, "sheet": 114, "bolt": 85 } (bolts 19 %, at most 8 events apart)
+  PASS Reduce flashing: no bolt in 30 min, a forced one is a sheet
+  PASS Reduce motion: slower (mean 13.0 s vs 8.1, floor 6.4 s)
+  PASS story: no title storm, near rain, splashes or spray
+  PASS story: the rain is as before (direction (0.35, -1.0, 0.15), 5000 drops)
+  PASS story: the beam shaft is unmasked, decay as before
+  PASS story: the storm is the director's (0.12)
+  PASS story: a sim strike lights as before (from its bearing, gain 1)
+  PASS the watch night still follows its storm curve (0.55 at 270 s)
+SEA radial: 203008 triangles, built in 271 ms
+  PASS title: storm held at 0.75 (0.75 at 8 s)
+  PASS title: the sim's own strikes are dropped (1 left)
+  PASS title: a near streak layer (1400) and the ring layer slanted by the gale
+  PASS title: the rain drifts north-east, before a south-west gale ((0.441724, -0.780872, -0.441724))
+  PASS title: splashes on the landing and walkway decks (220)
+  PASS title: spray bursts where the swell meets the ledges (6 emitters, 27 ledges, 8 bursts in 8 s)
+  PASS title: every count scales with the quality preset
+  PASS title: the beam's cone fades before the menu column
+  PASS title: bolts land right of the tower and on screen (x [0.75, 0.75, 0.75, 0.75, 0.9, 0.9, 0.92, 0.91], lantern 0.69)
+  PASS title: a bolt draws and its flash lights the island (gain 1.7)
+  PASS title, Reduce flashing: no bolt, the flash x0.3 (0.03 of 0.66)
+R24 VHF panel vs the radar scope (audit D5)
+  PASS the radar screen mesh is found
+  PASS 1920x1080: VHF panel [P: (1566.0, 238.5), S: (330.0, 603.0)] clear of the radar scope [P: (1189.359, 395.0339), S: (288.5769, 265.882)]
+  PASS 1920x1200: VHF panel [P: (1566.0, 298.5), S: (330.0, 603.0)] clear of the radar scope [P: (1214.843, 438.9265), S: (320.6409, 295.4245)]
+  PASS 1280x720: VHF panel [P: (1566.0, 238.5), S: (330.0, 603.0)] clear of the radar scope [P: (1189.359, 395.0339), S: (288.5769, 265.882)]
+  PASS dragging the title moves the panel and keeps it on screen ((1566.0, 238.5) -> [P: (1206.0, 477.0), S: (330.0, 603.0)])
+  PASS the dragged place is kept in Settings ((0.628125, 0.441667))
+  PASS the drag never reached the room (holding '')
+  PASS the moved panel comes back where it was left
+  PASS a double click on the title puts the panel back on the right edge
+R25 no line can be skipped; asides wait their turn (audit D1, D2)
+  PASS in-room line: Space, held Space, Enter, Tab, a click and RT neither finish nor advance it (shown 5 of 125)
+  PASS in-room line advances by itself after its reading time (on screen 9.3 s; reading 8.9 s, typing 3.0 s)
+  PASS radio line: Space, held Space, Enter, Tab, a click and RT neither finish nor advance it (shown 12 of 125)
+  PASS radio line advances by itself after its reading time (on screen 8.9 s; reading 8.9 s, typing 3.0 s)
+  PASS thought line: Space, held Space, Enter, Tab, a click and RT neither finish nor advance it (shown 2 of 125)
+  PASS thought line advances by itself after its reading time (on screen 9.4 s; reading 8.9 s, typing 3.0 s)
+  PASS Reading time x2 doubles a line's time (8.9 -> 17.8 s)
+  PASS Reading time cannot go below x0.75
+  PASS a change of speaker adds a moment
+  PASS there is no 'advance the line' action left to bind
+  PASS a radio conversation is up (ch3_forecast)
+  PASS E on the Tide Tables opens the 1953 volume (tide_tables)
+  PASS closing it during the call queues the Grant's thought (not dropped) without interrupting the call
+  PASS the Tide Tables thought is said 0.0 s after the call ends (<= 6 s)
+  PASS D9 dev flags follow the build type (debug here: true)
+  PASS D9 GameState drops every -- flag in a release build
+  PASS D9 a release build never treats itself as a test run
+  PASS D9 no shipped script preloads a capture / autotest script (0)
+  PASS D9 the export leaves the capture and autotest scripts out
+R26 stair door and stairwell (audit Stage S)
+  PASS stairwell.glb is loaded beside the room
+  PASS PT_stair_handwheel rides on the leaf
+  PASS PT_stair_dog_0 rides on the leaf
+  PASS PT_stair_dog_1 rides on the leaf
+  PASS the leaf carries its own collider (R8)
+  PASS no shut-shaped door collider and no invisible well box
+  PASS the lower bulkhead lamp lights only the lower level
+  PASS no room lamp reaches the lower level through the slab ([])
+  PASS the ladder and the service landing are on the lower layer (9 meshes)
+  PASS the lower level is hidden with the door shut
+  PASS the shut leaf is solid
+  PASS the leaf stays put while the wheel turns and the dogs lift (16 ticks)
+  PASS dogs up and wheel turned before the swing
+  PASS the lower level shows as the door starts to open
+  PASS the swing eases in and out (first 0.0053, middle 0.0858, last 0.0053 rad)
+  PASS the leaf ends at -105 deg
+  PASS the open leaf is solid where it stands
+  PASS nothing solid is left where the shut leaf was ([])
+  PASS the keeper can stand in the open doorway, up to the rail ([])
+  PASS the guard rail closes the hatch on the door side
+  PASS the drop chain closes the ladder head
+  PASS half way, the collider is where the leaf is
+  PASS closing: the dogs stay up until the leaf is home
+  PASS shut: dogs down, wheel back
+  PASS a save with the door open loads open, no replay
+  PASS a save with the door shut loads shut
+R27 sitting down and standing up without a glimpse (audit Stage P, C11)
+  PASS standing, no blend running: sit amount 0 (a loaded game starts here: saves keep no seat)
+  PASS sit down at 30 fps: the head never more than 5 cm ahead (-0.008 m) or aside (0.000 m), no seen vertex in view (0), 15 steps
+  PASS seated at the end (sit, s 1.00)
+  PASS stand up at 30 fps: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 15 steps
+  PASS on his feet at the end (idle)
+  PASS sit down at 60 fps: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 29 steps
+  PASS seated at the end (sit, s 1.00)
+  PASS stand up at 60 fps: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 29 steps
+  PASS on his feet at the end (idle)
+  PASS sit down at 120 fps: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 56 steps
+  PASS seated at the end (sit, s 1.00)
+  PASS stand up at 120 fps: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 56 steps
+  PASS on his feet at the end (idle)
+  PASS E half-way down stands up from there (s 0.54, largest step 0.080)
+  PASS half-way down and back up: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 43 steps
+  PASS E while standing up sits back down from there (largest step 0.080)
+  PASS standing up and back down: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 71 steps
+  PASS sitting down after a document: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 29 steps
+  PASS sitting down during a radio line: the head never more than 5 cm ahead (-0.006 m) or aside (0.000 m), no seen vertex in view (0), 29 steps
+  PASS radio to console: the body is put away (away)
+  PASS console straight to the radio: the head never more than 5 cm ahead (-0.023 m) or aside (0.000 m), no seen vertex in view (0), 29 steps
+  PASS a load while seated: the head never more than 5 cm ahead (-0.030 m) or aside (0.000 m), no seen vertex in view (0), 2 steps
+  PASS compass: the L sleeve bends 42 deg toward the elbow and its far end is out of the frame
+  PASS compass: hands ["L"] and 1 item(s) written for the fit check
+  PASS torch: the R sleeve bends 70 deg toward the elbow and its far end is out of the frame
+  PASS torch: hands ["R"] and 1 item(s) written for the fit check
+  PASS bino_half: the L sleeve bends 70 deg toward the elbow and its far end is out of the frame
+  PASS bino_half: the R sleeve bends 70 deg toward the elbow and its far end is out of the frame
+  PASS bino_half: hands ["L", "R"] and 1 item(s) written for the fit check
+  PASS compass_torch: the L sleeve bends 42 deg toward the elbow and its far end is out of the frame
+  PASS compass_torch: the R sleeve bends 70 deg toward the elbow and its far end is out of the frame
+  PASS compass_torch: hands ["L", "R"] and 2 item(s) written for the fit check
+R27 grips written to /Users/daniel/Documents/Projects OS/Tools : Software/Blender Dev/renders/last_light/stageP/grips (4)
+R28 one sea (audit Stage M, M1)
+  PASS the ocean shader's wave_fade is OceanWaves.FADE ([(800.0, 980.0), (460.0, 550.0), (300.0, 380.0), (210.0, 265.0), (150.0, 185.0), (110.0, 145.0)])
+  PASS the ocean shader's waves are OceanWaves.WAVES
+  PASS ocean.gdshader carries the distance fade and the calming that OceanWaves mirrors
+  PASS OceanWaves.height_at equals the shader's vertex displacement, 0 to 6000 m (worst 0.000000 m)
+  PASS beyond the swell's fade the sea is flat
+  PASS sea mesh preset 0: 108288 triangles <= 130000
+  PASS sea mesh preset 0: rings to the 6000 m rim, segment counts change by 2x at most
+  PASS sea mesh preset 0: every wave keeps >= 1.45 vertices per wavelength where it is not faded (1.49)
+  PASS sea mesh preset 1: 203008 triangles <= 240000
+  PASS sea mesh preset 1: rings to the 6000 m rim, segment counts change by 2x at most
+  PASS sea mesh preset 1: every wave keeps >= 2.50 vertices per wavelength where it is not faded (2.53)
+  PASS sea mesh preset 2: 357120 triangles <= 420000
+  PASS sea mesh preset 2: rings to the 6000 m rim, segment counts change by 2x at most
+  PASS sea mesh preset 2: every wave keeps >= 2.90 vertices per wavelength where it is not faded (3.00)
+  PASS sea mesh: every triangle faces up (0 do not)
+  PASS sea mesh: one closed disc, open only at the rim (boundary edges 256, rim 256, overused 0)
+  PASS the game's sea is the radial mesh for its quality preset
+  PASS the player camera sees past the rim (far 6500 m)
+  PASS the bolt foot (-2.2 m) is under the deepest trough at 400 m (-1.84 m)
+R29 one atmosphere (audit Stage M, M2)
+  PASS the sky draws the fog bank (not the legacy sky)
+  PASS no flat height-fog veil, no aerial perspective (height 0.000, aerial 0.00)
+  PASS the volumetric fog lays the same share over sky and sea (1.00)
+  PASS fog density at storm 0.12, dawn 0 is today's (0.00298)
+  PASS fog density at storm 0.55, dawn 0 is today's (0.00470)
+  PASS fog density at storm 1.00, dawn 0 is today's (0.00650)
+  PASS fog density at storm 0.25, dawn 1 is today's (0.00140)
+  PASS visibility 0.6 km in a full gale, 2.8 km at dawn (602, 2794 m)
+  PASS flash 0: the fog colour and the sky's murk are the same horizon colour ((0.12, 0.135, 0.16, 1.0) / (0.12, 0.135, 0.16, 1.0) / (0.12, 0.135, 0.16, 1.0))
+  PASS flash 1: the fog colour and the sky's murk are the same horizon colour ((0.1296, 0.1455, 0.1732, 1.0) / (0.1296, 0.1455, 0.1732, 1.0) / (0.1296, 0.1455, 0.1732, 1.0))
+  PASS a flash lights the murk (the fog and the bank together)
+  PASS below the horizon the sky is exactly the murk
+  PASS the cloud deck's gain is Atmosphere.sky_gain (1.82)
+  PASS sky gain: 1 on Low and without fog, about 1.8 at the ch1 storm (1.82)
+  PASS the gain lifts only the sky above the bank (the horizon match holds)
+R30 vessels in fog (audit Stage M, M4)
+  PASS a spawned vessel gets a view
+  PASS R30 fixture at rest before the loop: nothing but this test ticks the view (appear 0.0000, fade 0.0000, outside processing false)
+  PASS she is not drawn on the frame she is made (alpha 0.000)
+  PASS she comes out of the murk over 3 s (half at 1.52 s, 1.00 at 3.2 s)
+  PASS fade in: largest change in one 60 fps frame 0.0083 (H5: <= 0.15)
+  PASS fully there: the meshes are opaque again (no lasting alpha pass)
+  PASS the view never writes to the sim (position, heading, state)
+  PASS her lamps skip the depth fog (dimmed by its square root instead)
+  PASS at 230 m a lamp keeps 71 % of its light, her hull 50 % of its contrast
+  PASS SAVED: she fades over 10 s (alpha 0.50 at 5 s, done at the end: true)
+  PASS fade out: largest change in one 60 fps frame 0.0025 (H5: <= 0.15)
+  PASS her lamps fade with her (energy share 0.50 at alpha 0.50)
+R31 E3 sea (audit Stage E, E3)
+  PASS without --seafx the sea runs every E3 level (5)
+  PASS ocean.gdshader gates each E3 term on its level (1 to 5), so level 0 is the pre-E3 fragment
+  PASS the E3 uniforms carry their recorded defaults []
+  PASS E3 lives in fragment() only: vertex() and its mirrors (height_at, surface_ys, wake) are untouched
+  PASS night is 1 at night and 0 at dawn (1.00, 0.00)
+  PASS shore_field is RG8, 256 px
+  PASS G is the same distance as R over 48 m (2576 samples, worst 0.017)
+REGRESS_RESULT {"failed":0,"failures":[],"passed":503,"skipped":["R1 Input.mouse_mode checks (headless)","R7 OS pointer hidden in a pad device view (headless)","R8 real Input.mouse_mode after the loop (headless)","R13 window sizes (headless)"]}
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)

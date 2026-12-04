@@ -1,13 +1,13 @@
 {
-  "deck_version": "08dd9aed54fb",
+  "deck_version": "c4e6847e79f6",
   "sha256": {
-    "index.html": "6910f6e04cde594b37e3841f7c0363f8baba2933967b75ed10320ecb9656ef29",
-    "index.template.html": "355793ce6934abd8822c7628f047ee2d13db99e7b3e58ebf49640245046db857",
+    "index.html": "6ad7c8bc11e7e9010b82dba6337c70a7e359642df718f7985ac62283f67b704a",
+    "index.template.html": "1cf835497f692aa7c4343b1567362e8f8b264f0b17f15dd94b740e77f7600853",
     "README_START.txt": "a16cae89782b07779d41b5947ef6e6fc5c6b0b61c1c465d89aaf595eb0ea6643",
-    "SPEAKER_NOTES.md": "e812018d43ac2d823d764e4c5d6341a132c4364040669cb764d782d0229cfbfd",
+    "SPEAKER_NOTES.md": "d114571e36e5cd74991d9d57cd234bddf6e7155d47bdb1c9289c9da1113ac3b4",
     "RUN_OF_SHOW.md": "6b161f21db575c8b1be7c9a48a2b7ebdc16ec17f9a5d70ac6a25a9299e75ce98",
-    "VERSION.json": "695b46b6668efb7a009bc40c9c9e1c027f822850b20e4fb8491477adaf43e13e",
-    "The_Last_Light_zashtita.pdf": "87f09a6ea85f78b4e0e3abc44dc39f203b9b15957dee970c6c150c22a3a68f28",
+    "VERSION.json": "549cda584e7743f244bb1fd46b69915e4e3cdcfa4f6c66ba2d7486f57a632b8e",
+    "The_Last_Light_zashtita.pdf": "720f0a9398e8957165ac64de94f3ae924ca6f85f514316b87b87399b6f2ce283",
     "assets/fonts/Inter-Bold.ttf": "169bcaccf1254550bd2f3a425dab288597d925a383a3623cad8a5987ce7fa2c3",
     "assets/fonts/Inter-OFL.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
     "assets/fonts/Inter-Regular.ttf": "6d282528bdfdfda2b9a6e85206b1376ae00373bf39ef6e534cc4dd1b4b690ccc",
@@ -23,11 +23,12 @@
     "assets/img/07_dawn.jpg": "a4cd2c83ba82bb56e539ca56f342fbe88d6df8cdf374d945d7c63b21900f9eb7",
     "assets/img/08_ending_heard_together.jpg": "20cb63e30247d9d01e1300326c1894301ceca7423dd89ad7f020b0279816fc9c",
     "assets/img/morag_neutral.png": "76bb9dffcdd65f19742ef9aba9cbeba645f5ff0fd541dbb2e4bc9d378a663bbc",
+    "assets/img/qr_project.svg": "f5b40a268a72ac87a8ec5114e47d270e0a1089b94503099ea1a83f31bd4bffc6",
     "assets/img/radio_powered.jpg": "55885b76e77ebb4be0ef84d4d590ffac861921c87bfa343f7d736d53de69b102",
     "assets/img/radio_unpowered.jpg": "589634d037453d79bafeb4009e93e04836d236c0f996f7e72d590e2f02c4123c",
     "assets/img/trailer_poster.jpg": "125bb7b961bee0185d7e717649a54da1a545e6202b5df711cdfee8dc1afda769",
     "assets/video/trailer_excerpt.mp4": "1501def97817d9e582d24732348a59658e1afd34d6b90edba33c832a2f666e23",
-    "css/deck.css": "ec0031087203a000fda8d3ad9793169dd7dd19efb59ac0d6d99b9c7ea9c36870",
+    "css/deck.css": "cb0fb727ac098aa272f108371debb71bb5b16b4fe088ba6b4abc1e689bdd02ad",
     "js/deck.js": "4cce9e30c2796b90addc6db93204b4a6f1d282733b37ed23bd1b218be3be0cb5"
   }
 }

@@ -1,0 +1,138 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DLG conversations=97 problems=0
+DLG lines=536
+ERROR: Invalid named index 'charge_on' for base type Nil
+   at: execute (core/math/expression.cpp:1504)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:150)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: story condition failed: not sim.charge_on
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:152)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: Invalid named index 'gen' for base type Nil
+   at: execute (core/math/expression.cpp:1504)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:150)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: story condition failed: sim.gen == 2
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:152)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: Invalid named index 'charge_on' for base type Nil
+   at: execute (core/math/expression.cpp:1504)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:150)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: story condition failed: not sim.charge_on
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:152)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: Invalid named index 'gen' for base type Nil
+   at: execute (core/math/expression.cpp:1504)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:150)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+ERROR: story condition failed: sim.gen == 2
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] eval (res://scripts/story/story_state.gd:152)
+       [1] advance (res://scripts/story/dialogue_runner.gd:51)
+       [2] _dfs (res://tests/story_test.gd:203)
+       [3] _walk_all (res://tests/story_test.gd:171)
+       [4] _run (res://tests/story_test.gd:47)
+DLG explored paths=382
+BEAT_ACTIONS checked=229
+PORTRAITS tags=5 ["RORY(scared)", "CALLUM(guarded)", "MORAG(worried)", "ELSPETH(cold)", "HECTOR(sorry)"]
+FLAG_AUDIT set=45 unread=[]
+DLG_ACTIONS checked=127
+  LOCK policy 0 from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 52.1 %
+CAMPAIGN policy 0 ended=true ending=correction sim_seconds=1429 per_chapter={ 1: 330, 2: 179, 3: 460, 4: 169, 5: 6, 6: 283 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Hendrika": "saved", "Iona Star": "saved" }
+  CARD Correction: The Board opened a new inquiry in the spring. It took eleven minutes to read Morag's notebook into the record. | Father's letter was read after it. Nobody in the room looked at me while it was read, which was a kindness. | Alasdair Ross lived until August. Elspeth took him home to Leverburgh, and he was buried there under his own name. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK policy 1 from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 85.9 %
+CAMPAIGN policy 1 ended=true ending=nothing_to_report sim_seconds=1211 per_chapter={ 1: 330, 2: 179, 3: 203, 4: 169, 5: 45, 6: 282 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Iona Star": "saved" }
+  CARD Nothing to Report: Ross left with the morning tide in the black boat. Elspeth brought the Iona Star into Stornoway at noon and never knew who had held the light on her. | Some nights on sixteen I hear a carrier with no voice on it, and I don't answer it. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK policy 2 from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 81.1 %
+CAMPAIGN policy 2 ended=true ending=nothing_to_report sim_seconds=1213 per_chapter={ 1: 330, 2: 179, 3: 207, 4: 170, 5: 39, 6: 286 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Iona Star": "saved" }
+  CARD Nothing to Report: Ross left with the morning tide in the black boat. Elspeth brought the Iona Star into Stornoway at noon and never knew who had held the light on her. | Some nights on sixteen I hear a carrier with no voice on it, and I don't answer it. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK E2 truth + aground from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 51.9 %
+CAMPAIGN E2 truth + aground ended=true ending=heard_together sim_seconds=1272 per_chapter={ 1: 330, 2: 179, 3: 468, 4: 169, 5: 6, 6: 119 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Hendrika": "saved", "Iona Star": "lost" }
+  CARD Heard Together: The Iona Star was refloated on the March springs. Nobody was lost. | The two inquiries were heard together, the old one and the new. Morag read her notebook. I read my book. | Ross gave his evidence from a chair. Elspeth sat beside him and held his hand the whole day. He lived to hear it. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK E3 lie + saved + reunion from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 57.6 %
+CAMPAIGN E3 lie + saved + reunion ended=true ending=nothing_to_report sim_seconds=1472 per_chapter={ 1: 330, 2: 179, 3: 451, 4: 169, 5: 9, 6: 332 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Hendrika": "saved", "Iona Star": "saved" }
+  CARD Nothing to Report: Ross left with the morning tide. Elspeth met him on the pier at Stornoway that night. I heard it from Morag, not from either of them. | The Inquiry's finding stands. She knows it isn't true. She can't prove it. I could have. | He never used Father's letter. I think it was a kindness. I think it was the cruellest thing he ever did. | Some nights on sixteen I hear a carrier with no voice on it, and I don't answer it. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK E4 lie + aground from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 57.6 %
+CAMPAIGN E4 lie + aground ended=true ending=light_exhibited sim_seconds=1258 per_chapter={ 1: 330, 2: 179, 3: 451, 4: 169, 5: 9, 6: 118 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Hendrika": "saved", "Iona Star": "lost" }
+  CARD Light Exhibited Throughout: He never used Father's letter. I think it was a kindness. I think it was the cruellest thing he ever did. | There was a second inquiry, for the Iona Star. They read my log into the record. Light exhibited throughout. | They believed it. People always believe the light. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+  LOCK door shut throughout, truth from ch4:steps to ch5:bowl, ran while locked 0, lowest cells 52.0 %
+CAMPAIGN door shut throughout, truth ended=true ending=correction sim_seconds=1438 per_chapter={ 1: 330, 2: 179, 3: 468, 4: 169, 5: 6, 6: 284 } rescues={ "Kittiwake": "saved", "Gannet": "saved", "Corrie May": "saved", "Lowestoft Star": "saved", "Hendrika": "saved", "Iona Star": "saved" }
+  CARD Correction: The Board opened a new inquiry in the spring. It took eleven minutes to read Morag's notebook into the record. | Father's letter was read after it. Nobody in the room looked at me while it was read, which was a kindness. | Alasdair Ross lived until August. Elspeth took him home to Leverburgh, and he was buried there under his own name. | North Point Light. Fifteenth of November, nineteen seventy-one. | The light was kept.
+ENDINGS reached={ "correction": ["policy 0", "door shut throughout, truth"], "nothing_to_report": ["policy 1", "policy 2", "E3 lie + saved + reunion"], "heard_together": ["E2 truth + aground"], "light_exhibited": ["E4 lie + aground"] }
+  AUTOSAVE ch1:charge -> next conversation ch1_lit
+  AUTOSAVE ch1:kittiwake_home -> next conversation ch1_sula
+  AUTOSAVE ch1:teleprinter -> next conversation ch1_morag_late
+  AUTOSAVE ch2:trace -> next conversation ch2_trace
+  AUTOSAVE ch2:gannet_in -> next conversation ch2_sked
+  AUTOSAVE ch2:clear -> next conversation ch3_forecast
+  AUTOSAVE ch3:forecast -> next conversation ch3_forecast
+  AUTOSAVE ch3:both -> next conversation ch3_sked_missed
+  AUTOSAVE ch3:hendrika_in -> next conversation ch3_elspeth
+  AUTOSAVE ch3:dark_boat -> next conversation ch4_watch
+  AUTOSAVE ch4:approach -> next conversation ch4_watch
+  AUTOSAVE ch4:door -> next conversation ch5_ross
+  AUTOSAVE ch5:story -> next conversation ch5_ross
+  AUTOSAVE ch5:power -> next conversation ch6_iona
+  AUTOSAVE ch6:iona -> next conversation ch6_iona
+AUTOSAVE_RESUMES checked=15
+KITTIWAKE_POWER_OUT dead_radio_play=false hint=true daytank=true chapter=2 t=372
+TX_HIGH main_breaker=true demand=0.84
+OPENING_DUTIES A power={ "s": 3, "known": ["torch", "engine", "fuel", "charge"], "done": ["torch", "fuel", "engine", "charge"], "dropped": [] } log=["log_1622"]
+OPENING_DUTIES B-E ok=true
+D8_HINTS ok step=engine
+DUTY_ESCALATION ok=true events=[[0, "The generator cage", 0.0], [1, "The generator cage", 25.4], [2, "The generator cage", 60.4], [0, "In the generator c", 66.5]]
+A5 generator lock: run-down, fouled crank, floor 30.0 % over 900 s, save, drain, restart checked
+G6A ending sequence: 9 cases
+STATION_LOG rows=6 used=["log_1622", "log_1640", "log_1830", "log_1850", "log_2100", "log_2325"]
+SAVE_ROUNDTRIP saved_at=ch3 beat1 restored_ok=true finished=true spawned_after_load={ "Kittiwake": 1, "Gannet": 1, "Corrie May": 1, "Lowestoft Star": 1, "Hendrika": 1, "Visitor": 1, "Iona Star": 1 }
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:629)
+   GDScript backtrace (most recent call first):
+       [0] read (res://scripts/save_system.gd:66)
+       [1] _save_files (res://tests/story_test.gd:1110)
+       [2] _run (res://tests/story_test.gd:79)
+       [3] _kittiwake_power_out (res://tests/story_test.gd:690)
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:629)
+   GDScript backtrace (most recent call first):
+       [0] read (res://scripts/save_system.gd:66)
+       [1] exists (res://scripts/save_system.gd:91)
+       [2] _save_files (res://tests/story_test.gd:1111)
+       [3] _run (res://tests/story_test.gd:79)
+       [4] _kittiwake_power_out (res://tests/story_test.gd:690)
+SAVE_FILES ok=true summary=Ch. 2 · Strange Signals · 00:10 · played 10 min · 2026-11-25 17:53
+STORY_RESULT {"failed":0,"failures":[]}

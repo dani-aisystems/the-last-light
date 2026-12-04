@@ -213,7 +213,8 @@
 - **Renders:** new `blender/vessel_review.py`, which re-imports the GLBs. Sheets are at `renders/last_light/stageE/sheet_<vessel>.png`: three-quarter and side views at dusk and at night; 7x views at 120, 230 and 400 m, with fogged copies; the beam on the black boat. Every render was viewed.
 - **Open:** SY 214 at 230 m in the beam is PARTIAL (about 8 px at 720p; clean at 120 m).
 - **For Daniel:** the kind mapping and the E2 wiring proposal: model by ship name first, lights from the empties.
-- **Not done, on purpose:** no sync into `godot/` and no Godot work (E2 waits for Stage M's M4 and Daniel's go); no commit.
+- **E2 (2026-11-17) is on branch `stage-e2`** (worktree `exports/worktrees/last_light_e2`, latest `fe00dc4`). It covers models in the game, lights from the empties, motion on the GPU's surface, the wake (visible in captures) and bow spray, a `vessel_<name>_<range>` capture state, and 4 ships at 0.14 to 0.22 ms of CPU. In-game binocular captures are done. All headless suites pass. The main tree is untouched for Stage M. **Merge after Stage M's M4.** Still waiting: windowed captures and the bench (Daniel's OK), and whitecaps, foam and depth tint (after Stage M's `ocean.gdshader` work).
+- **Found:** Stage P's extracted `body_T_LL_*` / `hands_T_LL_*` textures (24 files) are untracked in main, so a clean checkout can't load the body or the hands.
 - **Chain** (no sync):
   1. `tools/py blender/vessels.py --paint`
   2. `tools/bl -P blender/vessels.py -- --new --build --bake --check --save`
@@ -248,7 +249,6 @@
   - `MeshInstance3D.bake_mesh_from_current_skeleton_pose()` fails headless (the skin is never registered with the renderer); R27 skins on the CPU;
   - `tools/godot` benches often open unfocused behind other windows (check `focused` in the JSON);
   - a nearest-point sign test misreads turned-in rims (use rays along the inner layer's normal).
-
 
 ## LATEST (2026-11-17): perf bisect done, P1 in; Stage S approved and committed locally
 - **Records:** `docs/last_light/audit-2026-11/12_perf_bisect.md`, `13_stageS_evidence.md`.

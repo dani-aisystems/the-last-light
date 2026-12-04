@@ -1,10 +1,10 @@
 {
-  "deck_version": "08dd9aed54fb",
+  "deck_version": "c4e6847e79f6",
   "game_build": "R7",
   "game_release": "v1.0.0",
   "sources": {
-    "presentation/index.template.html": "355793ce6934abd8822c7628f047ee2d13db99e7b3e58ebf49640245046db857",
-    "presentation/css/deck.css": "ec0031087203a000fda8d3ad9793169dd7dd19efb59ac0d6d99b9c7ea9c36870",
+    "presentation/index.template.html": "1cf835497f692aa7c4343b1567362e8f8b264f0b17f15dd94b740e77f7600853",
+    "presentation/css/deck.css": "cb0fb727ac098aa272f108371debb71bb5b16b4fe088ba6b4abc1e689bdd02ad",
     "presentation/js/deck.js": "4cce9e30c2796b90addc6db93204b4a6f1d282733b37ed23bd1b218be3be0cb5",
     "build/playtime/out/deck_tokens.json": "9e848b82ffa17c66460a097586b107da49c33c9bea0e22e2d8f9e25b74b2d819",
     "build/tests_result.json": "32386b0a4dc8d9250d25cd6b908e4a147e2f2f06017c619f76465d908d91eacb",
@@ -25,6 +25,7 @@
     "presentation/assets/img/07_dawn.jpg": "a4cd2c83ba82bb56e539ca56f342fbe88d6df8cdf374d945d7c63b21900f9eb7",
     "presentation/assets/img/08_ending_heard_together.jpg": "20cb63e30247d9d01e1300326c1894301ceca7423dd89ad7f020b0279816fc9c",
     "presentation/assets/img/morag_neutral.png": "76bb9dffcdd65f19742ef9aba9cbeba645f5ff0fd541dbb2e4bc9d378a663bbc",
+    "presentation/assets/img/qr_project.svg": "f5b40a268a72ac87a8ec5114e47d270e0a1089b94503099ea1a83f31bd4bffc6",
     "presentation/assets/img/radio_powered.jpg": "55885b76e77ebb4be0ef84d4d590ffac861921c87bfa343f7d736d53de69b102",
     "presentation/assets/img/radio_unpowered.jpg": "589634d037453d79bafeb4009e93e04836d236c0f996f7e72d590e2f02c4123c",
     "presentation/assets/img/trailer_poster.jpg": "125bb7b961bee0185d7e717649a54da1a545e6202b5df711cdfee8dc1afda769",

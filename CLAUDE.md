@@ -51,7 +51,7 @@ Daniel's workspace for creating 3D models, game assets, environments and short f
   - installing anything;
   - commits and pushes.
   
-  The project `.claude/settings.json` has ask rules for these. They still prompt under `bypassPermissions`.
+  The project `.claude/settings.json` prompts only for the irreversible ones: `rm -r`/`-rf`, downloads, installs, `git push`/`reset`/`clean`, and writes into `../Roblox Builder` or `~/blender_mcp`. Those still prompt under `bypassPermissions`. For the rest (plain deletes, overwrites, commits), ask in chat first (Daniel's choice, 2026-11-15).
 - **Forbidden in generated bpy code:** `os.remove`, `shutil.rmtree`, `subprocess`, sockets, `urllib`/`requests`, `read_factory_settings` in a live session.
 - **Never:**
   - paid or AI-generation APIs;

@@ -1,5 +1,5 @@
 <!doctype html><html lang="bg"><head><meta charset="utf-8">
-<meta name="deck-version" content="08dd9aed54fb"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Last Light · защита</title><link rel="stylesheet" href="css/deck.css"></head><body><div id="viewport"><div id="stage">
+<meta name="deck-version" content="c4e6847e79f6"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Last Light · защита</title><link rel="stylesheet" href="css/deck.css"></head><body><div id="viewport"><div id="stage">
 <section class="slide s1" data-sec="65">
 <div class="kicker">Глава 3 · Мораг Фрейзър, брегова охрана</div>
 <div class="title"><h1>Осемнайсет минути променят вината</h1></div>
@@ -18,9 +18,9 @@
 <section class="slide s2" data-sec="35">
 <div class="kicker">The Last Light · „Последната светлина“</div>
 <div class="title"><h1>Пазите фара. Водите корабите. Отговаряте.</h1></div>
-<img class="bg" src="assets/img/01_title_menu.jpg" alt="Истинският заглавен екран на The Last Light"><div class="scrim"></div><div class="identity"><p>Наративна игра от първо лице</p><p>Шест глави · от здрач до разсъмване</p><p>Един играч · офлайн · текст на английски</p></div><div class="technology">Godot 4.7 · GDScript · Blender</div>
-<div class="src">Build R7 / v1.0.0 · XI клас · заявено направление 3 „Разпределени приложения“</div>
-<aside class="notes">The Last Light е наративна игра от първо лице. Една нощ пазите фара North Point през 1971 година. Поддържате техниката, водите корабите покрай скалите и разговаряте по радиото. Това са две свързани части: какво правите и какво казвате. Шестте глави стигат от здрача до разсъмване. Играта е локална и работи без интернет. Направлението във формуляра е „Разпределени приложения“, но самата игра няма сървър или мрежова синхронизация.</aside>
+<img class="bg" src="assets/img/01_title_menu.jpg" alt="Истинският заглавен екран на The Last Light"><div class="scrim"></div><div class="identity"><p>Наративна игра от първо лице</p><p>Шест глави · от здрач до разсъмване</p><p>Един играч · офлайн · текст на английски</p></div><div class="technology">Godot 4.7 · ~18 800 реда GDScript + ~8 300 реда тестове · Blender</div>
+<div class="src">Build R7 / v1.0.0 · XI клас · заявено направление 3 „Разпределени приложения“ · играта е офлайн, без сървър; версиите и изданието са в GitHub</div>
+<aside class="notes">The Last Light е наративна игра от първо лице. Една нощ пазите фара North Point през 1971 година. Поддържате техниката, водите корабите покрай скалите и разговаряте по радиото. Това са две свързани части: какво правите и какво казвате. Шестте глави стигат от здрача до разсъмване. Играта е локална и работи без интернет. Играта е около 18 800 реда GDScript в 57 файла, а тестовете са още около 8 300 реда. Направлението във формуляра е „Разпределени приложения“, но самата игра няма сървър или мрежова синхронизация.</aside>
 </section>
 
 <section class="slide s3" data-sec="45">
@@ -82,7 +82,7 @@ with the set half dead. I’ll remember that.</pre></div><div class="takeaway">�
 <div class="kicker">Доказателство · същата логика като в играта</div>
 <div class="title"><h1>Проверявам точния отговор, не само края</h1></div>
 <div class="test-count"><b>5 / 5</b><p>контролирани случая<br>с очакван резултат</p><small>DialogueRunner + StoryState<br>без 3D интерфейс</small></div><div class="test-example"><h2>Пример: ранно признание → поправка сутринта</h2><dl><dt>Очаквано</dt><dd>“You told me first. In the dark, with the set half dead. I’ll remember that.”</dd><dt>Получено</dt><dd>“You told me first. In the dark, with the set half dead. I’ll remember that.”</dd></dl><p class="pos">Съвпадат флагът, отношението и избраната реплика.</p></div><div class="takeaway">Остава непроверено: Windows версията и пълно ръчно изиграване с хронометър.</div>
-<div class="src">Нова сверка: 26.11.2026 · build/morag_probe.gd + build/verify_morag.py · MORAG_VERIFICATION.json</div>
+<div class="src">Сверка 26.11: build/verify_morag.py · Тестове 25.11: run_tests 95/95 · opening_test 31/31 · regress_test 503/503 · story_test: 382 пътя, 0 грешки</div>
 <aside class="notes">Най-съществената проверка за това, което току-що показах, е точният текст на Мораг. Изпълнявам реалните разговори през DialogueRunner и StoryState. Проверявам пет случая: без ранния разговор, лъжа, отбягване, признание и признание с мълчание на сутринта. Сравнявам флаговете, отношението и очакваните реплики. Тук очакваният и полученият ред съвпадат. [ПАУЗА 3 с.] Отделните по-широки тестове от 25 ноември достигат четирите края. Това не доказва всичко: Windows версията и цялото ръчно изиграване с хронометър още не са проверени.</aside>
 </section>
 
@@ -115,8 +115,8 @@ with the set half dead. I’ll remember that.</pre></div><div class="takeaway">�
 <section class="slide s13" data-sec="15">
 <div class="kicker">Благодаря · въпроси</div>
 <div class="title"><h1>Отворете проекта</h1></div>
-<div class="primary-link"><a href="https://dani-aisystems.github.io/the-last-light/" target="_blank" rel="noopener"><span>dani-aisystems.github.io/</span><strong>the-last-light/</strong></a><p>Игра · документация · презентация</p></div><div class="secondary-links"><a href="https://github.com/dani-aisystems/the-last-light" target="_blank" rel="noopener">Изходен код в GitHub ↗</a><a href="https://github.com/dani-aisystems/the-last-light/releases/tag/v1.0.0" target="_blank" rel="noopener">Издание v1.0.0 ↗</a></div><div class="thanks">Готов съм за вашите въпроси.</div>
+<div class="primary-link"><a href="https://dani-aisystems.github.io/the-last-light/" target="_blank" rel="noopener"><span>dani-aisystems.github.io/</span><strong>the-last-light/</strong></a><p>Игра · документация · презентация</p></div><div class="secondary-links"><a href="https://github.com/dani-aisystems/the-last-light" target="_blank" rel="noopener">Изходен код в GitHub ↗</a><a href="https://github.com/dani-aisystems/the-last-light/releases/tag/v1.0.0" target="_blank" rel="noopener">Издание v1.0.0 ↗</a></div><img class="qr13" src="assets/img/qr_project.svg" alt="QR код към страницата на проекта"><div class="thanks">Готов съм за вашите въпроси.</div>
 <div class="src">Основен път: страницата на проекта · офлайн: връзките изискват интернет, самата презентация работи без него</div>
-<aside class="notes">Благодаря. На този адрес са страницата на проекта, играта, документацията и презентацията. Отдолу са изходният код и изданието. Готов съм за въпросите ви. [СТОП → остани на слайда. Резерв до общите 15 минути.]</aside>
+<aside class="notes">Благодаря. На този адрес са страницата на проекта, играта, документацията и презентацията. Отдолу са изходният код и изданието; QR кодът води към същата страница. Готов съм за въпросите ви. [СТОП → остани на слайда. Резерв до общите 15 минути.]</aside>
 </section>
 </div></div><div id="timer"></div><div id="notes"></div><script src="js/deck.js"></script></body></html>
