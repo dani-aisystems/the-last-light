@@ -1,0 +1,9 @@
+# reproducible: npm three (build.sh copies it in), raw QA screenshots (re-run build/qa_v2.py)
+build/node_modules/
+qa/final/
+qa/res/
+qa/live/
+qa/compB/
+qa/*.png
+qa/pass1_a.jpg
+qa/why.jpg

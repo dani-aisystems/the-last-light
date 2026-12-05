@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light · „Джон Атанасов“ 2026/27</title>
+<link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+<div id="viewport"><div id="stage">
+
+<!-- 1 · Cinematic opening: the game's own lighthouse, live -->
+<section class="slide dark" id="s-open" data-title="Откриване" data-sec="25">
+  <div class="gl" data-scene="lighthouse"><img class="fallback" src="assets/img/05_storm_tower.jpg" alt="Фарът в бурята, кадър от играта"><canvas></canvas></div>
+  <div class="layer vignette"></div>
+  <p class="corner tl">Национален есенен турнир по информационни технологии<br><b>„Джон Атанасов“ 2026/27</b></p>
+  <p class="corner tr">Направление 3<br>Разпределени приложения</p>
+  <h1 class="wordmark"><span class="w1">THE LAST</span> <span class="w2">LIGHT</span></h1>
+  <p class="tag">Една светлина. Един глас. История, която зависи от теб.</p>
+  <p class="corner br"><b>Даниел Янчев</b>ПГЕЕ, Пловдив · 11. клас</p>
+  <p class="corner bl sound-hint"><span class="key">M</span> звук на бурята</p>
+  <aside class="notes">Добър ден. Казвам се Даниел Янчев, ученик съм в 11. клас в ПГЕЕ, Пловдив. Това зад мен е фарът от моята игра The Last Light: същият 3D модел, пуснат в реално време в браузъра, с буря, дъжд и мълнии. Гръмотевицата идва толкова секунди след светкавицата, колкото в играта: разстоянието делено на скоростта на звука. Но вместо да ви разказвам за играта, искам да я опитате.</aside>
+</section>
+
+<!-- 2 · Let the jury play the radio -->
+<section class="slide dark" id="s-call" data-title="Радиото" data-sec="80" data-interactive data-enter="iris">
+  <img class="bleed" src="assets/img/v2/radio_desk.jpg" alt="Радиото на бюрото в стаята на пазача, кадър от играта">
+  <div class="layer call-scrim"></div>
+  <header class="head">
+    <p class="kicker">Опитайте сами</p>
+    <h2 class="h1">Една история, която не просто наблюдаваш</h2>
+    <p class="sub">Ноември 1971. Вие сте Калъм, пазачът на фара. Тъкмо сте върнали тока, когато радиото се обажда.</p>
+  </header>
+  <button class="hotspot" id="call-radio" aria-label="Радиото"><span class="ring"></span><span class="label">Вдигнете радиото</span></button>
+  <div class="vhf" id="call-vhf"><b>VHF · Канал 16</b><span id="call-status">Готово</span></div>
+  <div class="dlg-choices" id="call-choices"></div>
+  <div class="dlg" id="call-dlg">
+    <div class="portrait"><img id="call-portrait" src="assets/img/v2/morag_neutral.png" alt=""><span class="meter"><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="dlg-body"><p class="who" id="call-who">Мораг Фрейзър</p><p class="id" id="call-id">БРЕГОВА ОХРАНА СТОРНОУЕЙ · радиооператор М. Фрейзър</p><p class="line" id="call-line"></p></div>
+  </div>
+  <div class="memory" id="call-memory">
+    <p class="mk">Играта запомни</p>
+    <pre class="code" id="call-mem-code"></pre>
+    <p class="mrel"><span>Мораг</span><span class="bar"><i></i></span><b id="call-mem-rel"></b></p>
+    <p class="mnote">На разсъмване тя ще ви го върне.</p>
+  </div>
+  <aside class="notes">Глава 3, около един и половина през нощта. Мораг от бреговата охрана току-що е прочела стария си бележник от 1953 г.: в 01:52 фарът не е светел. А в дневника на фара пише 02:10, след корабокрушението. [клик върху радиото] Слушаме я. [при отговорите] Изберете вие: 1, 2 или 3. Каквото изберете, играта го записва като флаг и като отношение с Мораг. [картичката] Ето какво запомни играта. Ще се върнем към това в края. (Играта е на английски; репликите тук са в мой превод.)</aside>
+</section>
+
+<!-- 3 · Why a video game -->
+<section class="slide dark" id="s-why" data-title="Защо игра" data-sec="45" data-interactive>
+  <div class="layer why-bg"></div>
+  <header class="head">
+    <p class="kicker">Защо</p>
+    <h2 class="h1">Защо точно видеоигра?</h2>
+    <p class="sub">Винаги съм обичал игрите, които оставят повече от спомен за геймплея: истории, които те карат да мислиш, да чувстваш и да избираш.</p>
+  </header>
+  <svg class="links" viewBox="0 0 1920 1080" aria-hidden="true">
+    <path id="why-l1" d="M560 555 C 760 560, 920 600, 1047 630"/>
+    <path id="why-l2" d="M1060 540 C 1060 570, 1060 595, 1060 618"/>
+    <path id="why-l3" d="M1440 495 C 1300 520, 1160 580, 1073 630"/>
+    <path id="why-l4" d="M1480 815 C 1320 780, 1150 700, 1070 645"/>
+  </svg>
+  <button class="node n1" data-node="1"><span class="plate"><img src="assets/img/logos/papers_please.png" alt="Papers, Please"></span></button>
+  <button class="node n2" data-node="2"><span class="plate cover"><img src="assets/img/logos/edith_finch_cover.jpg" alt="What Remains of Edith Finch"></span></button>
+  <button class="node n3" data-node="3"><span class="plate"><img src="assets/img/logos/detroit.png" alt="Detroit: Become Human"></span></button>
+  <div class="node n4 ghost" data-node="4"><span>и още много</span></div>
+  <div class="core"><span class="glowdot"></span><b>THE LAST LIGHT</b></div>
+  <div class="principle p1"><p class="pt">Механиката е моралът</p><p>Правилата на играта сами задават трудния въпрос.</p><p class="ours">При мен: без ток радиото мълчи и историята чака.</p></div>
+  <div class="principle p2"><p class="pt">Всяка стая разказва</p><p>Предметите и пространството носят историята.</p><p class="ours">При мен: стаята на фара пази следите на бащата.</p></div>
+  <div class="principle p3"><p class="pt">Изборът има последици</p><p>Играта помни какво си казал и го връща.</p><p class="ours">При мен: флагове, отношения и четири края.</p></div>
+  <p class="why-end">С The Last Light исках да направя такава история сам, от идеята до последния ред код.</p>
+  <aside class="notes">Защо игра, а не филм или книга? Защото в играта историята се случва на теб. Израснах с игри, които разказват истории. Papers, Please ми показа, че самата механика може да е моралният въпрос. What Remains of Edith Finch, че една стая може да разказва. Detroit: Become Human, че изборът трябва да има последици. Това са само няколко от много. [последна стъпка] С The Last Light исках да направя такава история сам.</aside>
+</section>
+
+<!-- 4 · Systems: energy → radio → story -->
+<section class="slide dark" id="s-sys" data-title="Системи" data-sec="60" data-interactive>
+  <div class="sys-view">
+    <img class="st on" data-st="0" src="assets/img/v2/pw_desk_dark.jpg" alt="Стаята без ток, кадър от играта">
+    <img class="st" data-st="1" src="assets/img/v2/pw_batt_dark.jpg" alt="Таблото на батерията без заряд, кадър от играта">
+    <img class="st" data-st="2" src="assets/img/v2/pw_batt_charge.jpg" alt="Батерията се зарежда, кадър от играта">
+    <img class="st" data-st="3" src="assets/img/v2/pw_room.jpg" alt="Станцията с ток, кадър от играта">
+    <img class="st" data-st="4" src="assets/img/v2/pw_radio.jpg" alt="Радиото с ток, кадър от играта">
+    <p class="sys-cap" id="sys-cap">Станцията без ток. Батерията е на 0 %.</p>
+    <div class="gauge" id="sys-gauge"><span>Батерия</span><b id="sys-batt">0 %</b><i><em id="sys-bar"></em></i><small id="sys-speed"></small></div>
+  </div>
+  <header class="head">
+    <p class="kicker">Как работи</p>
+    <h2 class="h1">Механики, които движат историята</h2>
+    <p class="sub">Енергията, радиото и разказът са една свързана система.</p>
+  </header>
+  <div class="controls">
+    <button class="ctl" data-act="valve"><span class="key">E</span>Отвори горивния кран</button>
+    <button class="ctl" data-act="start"><span class="key">E</span>Задръж START<i class="crank"><em></em></i></button>
+    <button class="ctl" data-act="charge"><span class="key">E</span>Включи CHARGE</button>
+    <button class="ctl fault" data-act="trip">Изключи MAIN</button>
+  </div>
+  <ol class="chain" id="sys-chain">
+    <li data-n="fuel"><b>Гориво</b><span>кранът е затворен</span></li>
+    <li data-n="gen"><b>Генератор</b><span>спрян</span></li>
+    <li data-n="batt"><b>Батерия</b><span>0 %</span></li>
+    <li data-n="radio"><b>Радио</b><span>мълчи</span></li>
+    <li data-n="story"><b>История</b><span>чака</span></li>
+  </ol>
+  <div class="sys-code">
+    <p class="file">keeper_sim.gd · story_director.gd</p>
+<pre class="code"><span class="ln">137</span><span class="k">func</span> radio_on() -> bool:
+<span class="ln">138</span>	<span class="k">return</span> powered()   <span class="c"># main_breaker and battery > 0</span>
+<span class="ln">669</span><span class="k">if</span> _is_radio_conv(id) <span class="k">and not</span> sim.radio_on():
+<span class="ln">670</span>	_radio_wait = id   <span class="c"># held until the set has power</span></pre>
+  </div>
+  <p class="sys-story" id="sys-story"></p>
+  <aside class="notes">В играта нищо не се случва само. Ето нощта от началото: станцията е без ток. [кран] Отварям горивния кран. [START] Задържам START: генераторът пали след секунда и половина, колкото в играта. [CHARGE] Включвам зареждането: батерията пълни 1,6 % в секунда. Тук е ускорено. Щом има заряд, радиото оживява и чак тогава идва разговорът с Мораг. В кода радиоразговорът не се пропуска: StoryDirector го държи в _radio_wait, докато има ток. [MAIN] Ако главният прекъсвач падне, както в глава 3, историята пак спира и чака. Механиката е част от разказа.</aside>
+</section>
+
+<!-- 5 · Evolution -->
+<section class="slide dark" id="s-evo" data-title="Версии" data-sec="55" data-interactive>
+  <div class="evo-stage">
+    <img class="ev on" data-v="0" src="assets/img/v2/evo0_prototype.jpg" alt="Прототип с поглед отгоре">
+    <img class="ev" data-v="1" src="assets/img/v2/evo1_blender.jpg" alt="Стаята в Blender">
+    <img class="ev" data-v="2" src="assets/img/v2/evo2_godot.jpg" alt="Първата стая в Godot">
+    <img class="ev" data-v="3" src="assets/img/v2/evo3_story.jpg" alt="Версията с история">
+    <img class="ev" data-v="4" src="assets/img/v2/evo4_period.jpg" alt="Периодни материали">
+    <img class="ev" data-v="5" src="assets/img/v2/evo5_v1.jpg" alt="Издание v1.0.0">
+    <div class="cmp" id="evo-cmp"><img id="evo-cmp-img" src="assets/img/v2/evo2_godot.jpg" alt=""><span class="handle"><i></i></span><b class="cl">4.11 · първа стая в Godot</b><b class="cr">21.11 · v1.0.0</b></div>
+  </div>
+  <div class="layer evo-scrim"></div>
+  <header class="head">
+    <p class="kicker">Развитие</p>
+    <h2 class="h1">От идея до игрови свят</h2>
+    <p class="sub">Всяка версия решава нов проблем. От 3 до 21 ноември 2026.</p>
+  </header>
+  <div class="evo-card" id="evo-card"><p class="d" id="evo-d"></p><p class="t" id="evo-t"></p><p class="x" id="evo-x"></p><p class="c" id="evo-c"></p></div>
+  <div class="evo-axis">
+    <button data-v="0"><i></i><span>3.11</span><b>Прототип</b></button>
+    <button data-v="1"><i></i><span>3.11</span><b>Стая в Blender</b></button>
+    <button data-v="2"><i></i><span>4.11</span><b>Първо лице</b></button>
+    <button data-v="3"><i></i><span>4.11</span><b>История</b></button>
+    <button data-v="4"><i></i><span>4.11</span><b>Материали</b></button>
+    <button data-v="5"><i></i><span>21.11</span><b>v1.0.0</b></button>
+    <button class="cmpbtn" data-v="cmp"><i></i><span>Сравни</span><b>преди / сега</b></button>
+  </div>
+  <aside class="notes">Първата версия беше игра с поглед отгоре: пазиш лампата и водиш корабите. Работеше, но нямаше място за история, и още същия ден я изхвърлих. [Blender] Стаята на пазача, построена от код в Blender по мои референтни снимки. От тук нататък всички кадри са от една и съща камера, на едно и също място в стаята. [Godot] Стаята оживява в играта. [История] Идват главите и диалозите. [Материали] Материали и светлина от 1971 г. [v1.0.0] И изданието. [Сравни] Плъзнете чертата: същото място, преди и сега.</aside>
+</section>
+
+<!-- 6 · Method: I lead, AI assists, I verify -->
+<section class="slide paper" id="s-method" data-title="Метод" data-sec="50" data-interactive>
+  <header class="head">
+    <p class="kicker">Метод</p>
+    <h2 class="h1">Аз водя. AI помага. Аз проверявам.</h2>
+    <p class="sub">AI разшири възможностите ми, но посоката и отговорността останаха мои.</p>
+  </header>
+  <svg class="path" viewBox="0 0 1920 1080" aria-hidden="true">
+    <path class="track" d="M190 470 C 320 380, 450 380, 580 470 S 840 560, 970 470 S 1230 380, 1360 470 S 1620 560, 1750 470"/>
+    <path class="loop" d="M1740 560 C 1640 700, 1110 700, 990 575"/>
+    <text class="loopt" x="1270" y="700" text-anchor="middle">следваща итерация</text>
+  </svg>
+  <button class="stg g1" data-g="1"><span class="ic"><svg viewBox="0 0 48 48"><path d="M24 6a12 12 0 0 0-7 21.7V33h14v-5.3A12 12 0 0 0 24 6zM19 38h10M21 43h6"/></svg></span><b>Идея</b></button>
+  <button class="stg g2" data-g="2"><span class="ic"><svg viewBox="0 0 48 48"><path d="M8 40V12l10-4 12 4 10-4v28l-10 4-12-4-10 4zM18 8v28M30 12v28"/></svg></span><b>Проектиране</b></button>
+  <button class="stg g3" data-g="3"><span class="ic"><svg viewBox="0 0 48 48"><path d="M17 14 7 24l10 10M31 14l10 10-10 10M27 10l-6 28"/></svg></span><b>Разработка с AI</b></button>
+  <button class="stg g4" data-g="4"><span class="ic"><svg viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/><circle cx="24" cy="24" r="19"/></svg></span><b>Интеграция и тестове</b></button>
+  <button class="stg g5" data-g="5"><span class="ic"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="12"/><path d="M30 30l11 11"/></svg></span><b>Анализ и подобрение</b></button>
+  <div class="mpanel" id="m-panel">
+    <div class="mcol"><p class="ml">Моята роля</p><p class="mv" id="m-role"></p></div>
+    <div class="mcol"><p class="ml">Инструменти</p><div class="mv tools" id="m-tools"></div></div>
+    <div class="mcol"><p class="ml">Пример от проекта</p><p class="mv" id="m-ex"></p></div>
+  </div>
+  <p class="declared">Обявени в декларацията: Claude Code (код и Blender скриптове), ChatGPT (портретите и панелите на финалите, мои изображения), Suno (музиката), ElevenLabs (гласът само в трейлъра), CC0 текстури, звуци и базови модели.</p>
+  <aside class="notes">Как точно е направена играта? Работя в цикъл. Идеята, историята и героите са мои. После проектирам: референтни снимки, дизайн документи, правила. Разработката е с AI: описвам задачата и критериите, Claude Code пише кода и Blender скриптовете. После интегрирам и проверявам: тестове, кадри, играя сам. И накрая анализирам: приемам или връщам, а всяко важно решение е записано. Пример: отхвърлих нов ефект на мъгла, защото скриваше корабите. AI ми позволи да направя неща, които сам нямаше да успея за три седмици, но решенията и отговорността са мои.</aside>
+</section>
+
+<!-- 7 · The radio as a modelling achievement -->
+<section class="slide paper" id="s-model" data-title="3D радиото" data-sec="40" data-interactive>
+  <div class="gl" data-scene="radio"><img class="fallback" src="assets/img/radio_textured.png" alt="Радиото, изолиран рендер от играта"><canvas></canvas></div>
+  <header class="head">
+    <p class="kicker">3D моделиране</p>
+    <h2 class="h1">Радиото, построено от код</h2>
+    <p class="sub">Без изтеглен модел: всяка част е описана в Python и сглобена в Blender.</p>
+  </header>
+  <p class="drag-hint"><span class="key">↻</span>Плъзнете, за да го завъртите</p>
+  <div class="tri" id="m-tri"><b id="m-tri-n">0</b><span>триъгълника</span><small id="m-parts"></small></div>
+  <ol class="pipe">
+    <li><b>spec.py</b><span>размери в метри</span></li>
+    <li><b>build.py</b><span>кутия, жалузи, копчета</span></li>
+    <li><b>проверка</b><span>мащаб, имена, бюджет</span></li>
+    <li><b>glTF</b><span>експорт и повторен импорт</span></li>
+    <li><b>Godot</b><span>светлина, звук, взаимодействие</span></li>
+  </ol>
+  <p class="room-stat">Цялата стая: <b>128 090</b> триъгълника в <b>214</b> обекта, <b>0</b> грешки при автоматичната проверка.</p>
+  <aside class="notes">Това е самото радио от играта, в реално време. Можете да го завъртите. [клик] Ето го като геометрия: 2 870 триъгълника. Никакъв изтеглен модел: кутията, жалузите и копчетата са описани в Python, а циферблатът е нарисуван от код. Всяка промяна минава през автоматичен конвейер: проверка на мащаба, имената и бюджета, експорт, повторен импорт и чак тогава Godot. Цялата стая е 128 хиляди триъгълника в 214 обекта, без нито една грешка при проверката.</aside>
+</section>
+
+<!-- 8 · Code explorer -->
+<section class="slide dark" id="s-code" data-title="Кодът" data-sec="75" data-interactive>
+  <header class="head">
+    <p class="kicker">Програмиране</p>
+    <h2 class="h1">Кодът зад решенията</h2>
+    <p class="sub">Четири системи от играта: истински код и това, което той прави.</p>
+  </header>
+  <nav class="tabs" id="code-tabs">
+    <button data-tab="0"><span class="key">1</span>Изборът се помни</button>
+    <button data-tab="1"><span class="key">2</span>Бурята изяжда думите</button>
+    <button data-tab="2"><span class="key">3</span>Мълния и гръм</button>
+    <button data-tab="3"><span class="key">4</span>Четири края</button>
+  </nav>
+  <div class="codepane"><p class="file" id="code-file"></p><pre class="code" id="code-src"></pre></div>
+  <div class="codelive" id="code-live"></div>
+  <aside class="notes">Играта е софтуер: 80 файла GDScript, над 27 хиляди реда. Ето четири системи. [1] Изборът се помни: отговорът ви от радиото поставя флаг и променя отношението, ограничено между −3 и +3. На разсъмване същият сценарий проверява условието. [2] Бурята изяжда думите: колкото по-силна е бурята, толкова повече думи от корабите се губят. Това е същият алгоритъм, пренесен ред по ред. [3] Мълния и гръм: мълнията пада на 400 до 900 метра, а гърмът идва след разстоянието делено на 343 метра в секунда. Едно събитие движи и картината, и звука. [4] Краят: два въпроса, четири края, точно тези редове.</aside>
+</section>
+
+<!-- 9 · Proof -->
+<section class="slide paper" id="s-proof" data-title="Проверка" data-sec="30">
+  <svg class="tree" id="proof-tree" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+  <header class="head">
+    <p class="kicker">Качество</p>
+    <h2 class="h1">Проверено, а не само построено</h2>
+    <p class="sub">Тест обхожда всеки път през диалозите, а ботове изиграват цели нощи.</p>
+  </header>
+  <div class="big"><b class="count" data-to="382">0</b><span>пътя през всички диалози<br><em>0 задънени</em></span></div>
+  <ul class="facts">
+    <li><b><span class="count" data-to="503">0</span> / 503</b><span>регресионни проверки</span></li>
+    <li><b>95 / 95 · 31 / 31</b><span>модулни тестове и тестове на началото</span></li>
+    <li><b>4 от 4</b><span>края, достигнати от бот в цели кампании</span></li>
+    <li><b><span class="count" data-to="27310">0</span></b><span>реда GDScript в 80 файла, 8 368 от тях са тестове</span></li>
+  </ul>
+  <p class="proof-foot">story_test: 97 разговора, 536 реда. Резултати на изданието v1.0.0, 25.11.2026. Играта изиграха и съученици и приятели.</p>
+  <aside class="notes">Как знам, че работи? Тестът story_test минава по всички 382 пътя през диалозите и няма нито един задънен път. Регресионните проверки са 503 от 503. Бот изиграва цели кампании и стига до всичките четири края. Играта изиграха и мои съученици и приятели: най-силно ги впечатлиха графиката, картата и емоцията.</aside>
+</section>
+
+<!-- 10 · Gameplay -->
+<section class="slide dark" id="s-clip" data-title="Видео" data-sec="35" data-interactive>
+  <video id="clip" src="assets/video/gameplay_montage.mp4" poster="assets/img/clip_poster.jpg" preload="auto" playsinline></video>
+  <div class="layer clip-scrim"></div>
+  <header class="head clip-head">
+    <p class="kicker">От играта</p>
+    <h2 class="h1">Нощта в движение</h2>
+    <p class="sub">25 секунди, записани в самата игра, издание v1.0.0.</p>
+  </header>
+  <div class="clip-bar">
+    <button class="pp" id="clip-pp" aria-label="Пусни"><svg viewBox="0 0 24 24"><path class="play" d="M7 4l13 8-13 8z"/><path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div class="chips">
+      <button data-t="1">Фарът</button><button data-t="7">Радиото</button><button data-t="16">Бинокълът</button><button data-t="23.6">Стаята</button>
+    </div>
+    <div class="scrub" id="clip-scrub"><i id="clip-prog"></i></div>
+    <span class="time" id="clip-time">0:00 / 0:25</span>
+  </div>
+  <aside class="notes">Нека видим всичко това в движение. [→ пуска видеото, със звук] Фарът в бурята, радиото, бинокълът, стаята. Записано в самата игра.</aside>
+</section>
+
+<!-- 11 · Next -->
+<section class="slide paper" id="s-next" data-title="Напред" data-sec="25">
+  <header class="head">
+    <p class="kicker">Напред</p>
+    <h2 class="h1">Версия 1.0. Не краят.</h2>
+    <p class="sub">Днес: завършена игра за един играч. Радиото е симулация вътре в самата игра.</p>
+  </header>
+  <ol class="road">
+    <li><i>1</i><b>Повече играчи</b><span>тестове извън моя кръг</span></li>
+    <li><i>2</i><b>Темпо и полиране</b><span>по техните бележки</span></li>
+    <li><i>3</i><b>Ново съдържание</b><span>озвучаване, нови глави</span></li>
+    <li><i>4</i><b>Steam</b><span>страница и издание</span></li>
+  </ol>
+  <div class="next-band"><img src="assets/img/v2/room_dawn.jpg" alt="Стаята на пазача на разсъмване, кадър от играта"></div>
+  <p class="plans">Планове, не постижения. Изданието и изходният код вече са публични в GitHub.</p>
+  <aside class="notes">The Last Light е офлайн игра за един играч; радиото е симулация в играта, няма мрежов сървър. Изданието и изходният код са в GitHub. Какво следва: повече играчи извън моя кръг, полиране на темпото по техните бележки, озвучаване и нови глави, а целта ми е издание в Steam. Това са планове, не постижения.</aside>
+</section>
+
+<!-- 12 · Finale: dawn, the answer comes back -->
+<section class="slide dark" id="s-final" data-title="Финал" data-sec="30" data-enter="fade-slow">
+  <div class="gl" data-scene="dawn"><img class="fallback" src="assets/img/07_dawn.jpg" alt="Разсъмване, кадър от играта"><canvas></canvas></div>
+  <div class="layer final-scrim"></div>
+  <p class="clock">06:30 · Разсъмване</p>
+  <div class="dlg small" id="fin-dlg">
+    <div class="portrait"><img src="assets/img/v2/morag_neutral.png" alt=""><span class="meter"><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="dlg-body"><p class="ctx" id="fin-ctx">Калъм казва истината. Мораг помни какво ѝ отговорихте през нощта:</p><p class="who">Мораг Фрейзър</p><p class="line" id="fin-line"></p></div>
+  </div>
+  <h2 class="fin-title">Каквото кажеш в полунощ, фарът ти го връща на разсъмване.</h2>
+  <div class="fin-sign"><p class="mark">THE LAST LIGHT</p><p class="me">Даниел Янчев · ПГЕЕ, Пловдив</p></div>
+  <div class="fin-qr"><img src="assets/img/v2/qr.svg" alt="QR код към страницата на проекта"><div><p class="inv">Изиграйте я.<br>Разгледайте кода.</p><p class="url">dani-aisystems.github.io/<br>the-last-light</p></div></div>
+  <aside class="notes">Шест часа и половина сутринта. Бурята е минала. Ако на разсъмване Калъм каже истината, Мораг си спомня какво сте ѝ отговорили преди пет часа. [пауза] Каквото кажеш в полунощ, фарът ти го връща на разсъмване. Това исках да направя: свят, в който думите ти имат тежест. Играта и кодът са на този QR код. Благодаря ви. Готов съм за вашите въпроси.</aside>
+</section>
+
+<!-- Appendix: outside the main flow (G + number + Enter, or O) -->
+<section class="slide paper appx" id="a-arch" data-appendix data-title="Резерва: архитектура">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Архитектура: данни, логика, изглед</h2>
+  <ul><li><b>Данни.</b> chapters.json: 6 глави, 60 сцени. Седем файла .dlg с 97 разговора. keeper_config.gd: числата на станцията.</li><li><b>Логика.</b> StoryDirector, DialogueRunner, StoryState; KeeperSim е детерминистична симулация на тока, лампата, корабите и бурята.</li><li><b>Изглед.</b> StoryPresenter, DialogueUI, fp_ui, AudioDirector. Само показват и връщат избора.</li><li><b>Autoload.</b> GameState, Settings, SaveSystem. Светът се строи от код: 2 сцени .tscn, 12 шейдъра.</li><li><b>Обем.</b> 80 файла GDScript, 27 310 реда: 18 942 в играта и 8 368 в тестовете.</li></ul>
+  <aside class="notes">Три слоя. Логиката не знае за екрана, затова тестовете пускат цели кампании без интерфейс.</aside>
+</section>
+<section class="slide paper appx" id="a-save" data-appendix data-title="Резерва: запис">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Как се пази изборът</h2>
+  <ul><li>DialogueRunner.choose() записва историята и last_choice_&lt;разговор&gt;; действията ! set и ! add променят StoryState.</li><li>Отношенията rel.* са ограничени между −3 и +3.</li><li>Автоматичен запис при всяка нова сцена: SaveSystem пише JSON във временен файл и го преименува; пази и предишния запис (auto_prev).</li><li>Формат на записа версия 2, с миграция на по-стари записи; 70 записани примера в save_compat_test.</li></ul>
+  <aside class="notes">Записът минава през временен файл и преименуване. В кода е отбелязан като „почти атомарен“: копието auto_prev се прави преди записа.</aside>
+</section>
+<section class="slide paper appx" id="a-tests" data-appendix data-title="Резерва: тестове">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Тестове: какво покриват</h2>
+  <ul><li><b>story_test:</b> всички 382 пътя през диалозите (два прохода, с празни и с „богати“ флагове); цели кампании с бот за няколко стратегии; 4 края; стари записи.</li><li><b>regress_test 503/503:</b> вход, мишка, диалог, радиопанел, механики на историята.</li><li><b>run_tests 95/95, opening_test 31/31;</b> interaction, qa_sweep (всеки ред се побира на екрана), save_compat.</li><li><b>sim_v2:</b> цели нощи. Бездействащ бот губи, опитен бот печели всеки път.</li><li><b>pytest:</b> 37 теста за файловете от Blender, звука и финалните кадри.</li></ul>
+  <aside class="notes">При първото пускане регресията беше 502 от 503 заради натоварена машина; при повторно 503 от 503. Пътищата над дълбочина 6 избора се броят като един път.</aside>
+</section>
+<section class="slide paper appx" id="a-tools" data-appendix data-title="Резерва: инструменти">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Инструменти и лицензи</h2>
+  <ul><li>Godot 4.7.2, Blender 5.2, Python, FFmpeg, Git и Git LFS.</li><li>Claude Code: код и Blender скриптове, под мой контрол и проверка.</li><li>ChatGPT: 9 панела на финалите и портретите, мои изображения, обявени като изключение.</li><li>Suno: музиката, генерирана, подбрана и режисирана от мен. ElevenLabs: само гласът в трейлъра; в играта няма озвучаване.</li><li>CC0: 14 набора текстури (Poly Haven), 9 звука (Freesound), базови модели на телата (Blender Studio). Шрифтове с OFL. three.js (MIT) в тази презентация.</li></ul>
+  <aside class="notes">Всичко е в декларацията, Приложение 4. Логата на игрите в слайда „Защо“ са с източници в assets/img/logos/SOURCES.md.</aside>
+</section>
+<section class="slide paper appx" id="a-dir3" data-appendix data-title="Резерва: направление 3">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Направление 3: къде е разпределената част?</h2>
+  <ul><li>The Last Light е офлайн игра за един играч.</li><li>Радиото и корабите са локална симулация; няма мрежов сървър или синхронизация между машини.</li><li>Онлайн са изданието и изходният код в GitHub, страницата на проекта и материалите за журито.</li><li>Модулната структура (данни, логика, изглед) позволява мрежово радио в бъдеще, но днес то не съществува.</li></ul>
+  <aside class="notes">Не твърдя мрежова функционалност, която я няма. Съответствието с направлението остава за преценка на комисията.</aside>
+</section>
+<section class="slide paper appx" id="a-time" data-appendix data-title="Резерва: време за игра">
+  <p class="kicker">Резерва за въпроси</p><h2 class="h1">Колко трае една игра</h2>
+  <ul><li>Ориентировъчно 65 до 110 минути, типично около 80, без финалните надписи.</li><li>Изчислено от два пълни маршрута на бота, с времето за всеки ред по формулата на играта, плюс оценка за човешките действия.</li><li>Най-голямата неопределеност: колко време отнемат задачите на нов играч.</li></ul>
+  <aside class="notes">Числото е изчислено, не измерено с хронометър.</aside>
+</section>
+<section class="slide dark appx" id="a-trailer" data-appendix data-title="Резерва: трейлър" data-interactive>
+  <p class="kicker light">Резерва: трейлър, 1:17</p>
+  <video src="assets/video/trailer.mp4" preload="metadata" playsinline controls></video>
+  <p class="cue"></p>
+  <aside class="notes">Само ако журито поиска. Гласът в трейлъра е ElevenLabs; в самата игра няма озвучаване.</aside>
+</section>
+
+</div></div>
+
+<div id="progress"><i></i></div><div id="counter"></div><div id="jump"></div>
+<button id="snd" aria-label="Звук"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
+<div id="toast"></div>
+<div id="notes"></div>
+<div id="pview"><div class="clock"><span id="pclock">00:00</span><small id="pslide"></small></div><div class="next" id="pnext"></div><div class="pnotes" id="pnotes"></div></div>
+<div id="overview"></div>
+<div id="help">
+  <h3>Управление</h3>
+  <dl>
+    <dt>→ · Space · PgDn</dt><dd>напред: следващата стъпка в слайда, после следващия слайд</dd>
+    <dt>← · PgUp</dt><dd>назад</dd>
+    <dt>1 2 3 4</dt><dd>отговор на радиото / раздел в слайда с кода</dd>
+    <dt>R</dt><dd>рестарт на демонстрацията в слайда</dd>
+    <dt>S</dt><dd>прескача демонстрацията до края ѝ</dd>
+    <dt>M</dt><dd>звук: включен / изключен</dd>
+    <dt>G, число, Enter</dt><dd>отива на слайд (резервите са 13 до 19)</dd>
+    <dt>F</dt><dd>цял екран</dd>
+    <dt>N · P · O</dt><dd>бележки · режим за водещия · преглед на слайдовете</dd>
+    <dt>T</dt><dd>нулира часовника</dd>
+    <dt>H · ?</dt><dd>това меню</dd>
+    <dt>Esc</dt><dd>затваря менюта</dd>
+  </dl>
+  <p>Клик с мишката води напред само в спокойните слайдове. В интерактивните слайдове кликът действа само върху обектите.</p>
+</div>
+
+<script src="js/models.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/demos.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>

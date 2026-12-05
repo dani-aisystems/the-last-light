@@ -1,0 +1,202 @@
+[
+ {
+  "test": "forward: every main slide visited in order",
+  "pass": true,
+  "detail": "12 of 12; presses 48"
+ },
+ {
+  "test": "radio reply 1 picked with the digit key",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "finale plays the dawn line for the chosen reply (lie)",
+  "pass": true,
+  "detail": "Приех и записах. Всяка дума. В един и половина ми каза, че дневникът е верен. Няма да го с"
+ },
+ {
+  "test": "finale holds (→ does not leave the last main slide)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "QR on the finale decodes at 100 % scale",
+  "pass": true,
+  "detail": "https://dani-aisystems.github.io/the-last-light/"
+ },
+ {
+  "test": "QR on the finale decodes at 50 % scale",
+  "pass": true,
+  "detail": "https://dani-aisystems.github.io/the-last-light/"
+ },
+ {
+  "test": "QR on the finale decodes at 40 % scale",
+  "pass": true,
+  "detail": "https://dani-aisystems.github.io/the-last-light/"
+ },
+ {
+  "test": "QR on the finale decodes at 33 % scale",
+  "pass": true,
+  "detail": "https://dani-aisystems.github.io/the-last-light/"
+ },
+ {
+  "test": "backward: returns to slide 1",
+  "pass": true,
+  "detail": "presses 38"
+ },
+ {
+  "test": "a bare digit does not jump (slide 3)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "G 15 Enter jumps to appendix slide 15",
+  "pass": true,
+  "detail": "a-tests"
+ },
+ {
+  "test": "clicking the radio starts the call without leaving the slide",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "choice by click: admit recorded, still on slide 2",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "memory card shows the real flag",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "R resets the call",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "S skips to the finished call (admit)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "a click on empty space in an interactive slide does not advance",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "START before the fuel valve is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "charging powers the radio and the story",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "MAIN trip: radio off, story waits",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "dragging and clicking the radio do not advance",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "triangle count read from the live mesh is 2 870",
+  "pass": true,
+  "detail": "2870"
+ },
+ {
+  "test": "→ shows the wire state",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "→ from the wire state goes on to the next slide (no return to textured)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "← back into the radio slide lands on the wire state",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "← again shows the textured radio",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "digit 4 opens the endings tab",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "toggling the truth switch picks 'Нищо за докладване'",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "the code has no highlighter artefacts",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "→ plays the gameplay video",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "→ while playing moves on and pauses the video",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "a click on a quiet slide advances",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "O toggles overview",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "P toggles presenter",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "N toggles show-notes",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "H toggles help",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "M toggles sound",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "?static keeps the image fallback on the opening",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "no page errors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "no network requests (offline)",
+  "pass": true,
+  "detail": ""
+ }
+]
